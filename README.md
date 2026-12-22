@@ -1,63 +1,102 @@
-# TP53 variant analysis on GRCh38
+# Analyzing Genetic Variations in the Human TP53 Gene Using Python
 
-How many different changes can ClinVar report at one position in the human TP53 gene? This Python project follows public records from NCBI through reference checks, allele classification, Ensembl Variant Effect Predictor (VEP) and a reproducible report. The interactive dashboard runs locally.
+Before a cell divides, it copies its deoxyribonucleic acid (DNA). When that DNA is damaged, a protein called p53 can pause cell division while the cell makes repairs. The **tumor protein p53 gene (TP53)** carries the instructions for making this protein. I chose this gene because problems with p53 can allow damaged cells to keep dividing.
 
-**[Read the four-page report](report/final_report.pdf)** · [Explore the cleaned CSV](data/processed/tp53_variants.csv) · [Check the counts](results/summary.csv) · [Review the exclusions](data/processed/excluded.csv)
+I wanted to know **which type of DNA change appeared most often in TP53**. I compared records from ClinVar, a public database where labs report genetic variants. A variant is a difference from a shared reference sequence.
 
-![Records per genomic position on chromosome 17](results/figures/genomic_positions.png)
+**[Read the four-page research report](report/final_report.pdf)** · [View the records](data/processed/tp53_variants.csv) · [See all counts](results/summary.csv)
 
-## Findings from the saved run
+## What I found
 
-The ClinVar summary dated **15 December 2026** was retrieved on **22 December 2026**. Of 3,969 exact TP53 records on GRCh38, 3,942 passed quality checks and occupied 1,689 distinct positions.
+**2,773 of the 3,942 records (70.3%) showed a change in one DNA letter.** These changes are called single nucleotide variants (SNVs). Deletions were the next largest group, followed by insertions and complex replacements.
 
-| Question | Observation | Evidence |
+![A bar graph comparing 2,773 single-letter substitutions, 715 deletions, 312 insertions and 142 complex replacements](results/figures/variant_distribution.png)
+
+Each record describes a different variant. Many people can have the same variant. These counts cannot tell us how common a change is in the population or predict a person's cancer risk.
+
+## One change in the TP53 gene
+
+I looked more closely at [ClinVar record 12356](https://www.ncbi.nlm.nih.gov/clinvar/variation/12356/). At position **7,674,220** on chromosome 17, the reference DNA has cytosine (C). The variant has thymine (T) in its place. The nearby letters also include guanine (G).
+
+| Sequence | Four letters before | Position 7,674,220 | Four letters after |
+| --- | --- | :---: | --- |
+| Reference | CCTC | **C** | GGTT |
+| Record 12356 | CCTC | **T** | GGTT |
+
+The full ClinVar entry describes what happens in p53. At position 248 in the protein, one amino acid, arginine, is replaced by another, glutamine. I counted this as a single-letter substitution. Three other records start at the same DNA position. Two replace C with adenine (A) or G, and one adds a G directly after the C.
+
+## What the five graphs show
+
+| Figure | What I found | Why it matters |
 | --- | --- | --- |
-| Which changes occur? | 2,773 single nucleotide variants (70.3%), 715 deletions, 312 insertions and 142 complex replacements | [Variant types](results/figures/variant_distribution.png) |
-| Where do records coincide? | The maximum was 10 records anchored at chr17 position 7,676,040. Multiple alleles can share one anchor. | [All positions](results/positions.csv) |
-| What did ClinVar report? | 952 records had uncertain significance, 537 had conflicting classifications and 123 lacked a reported germline classification. | [Clinical classifications](results/figures/clinical_significance.png) |
-| What kind of review occurred? | 1,745 records had one submitter providing criteria. Expert panels reviewed 191. | [Review status](results/figures/review_status.png) |
-| What did VEP predict? | Of 250 sampled alleles with a MANE Select match, 87 had only a missense term and 7 had both missense and splice-region terms. | [Consequence combinations](results/figures/consequences.png) |
+| [1. Types of changes](results/figures/variant_distribution.png) | About seven in ten records showed a single-letter substitution. | This answered my main question about the most frequent change in the records. |
+| [2. Positions on chromosome 17](results/figures/genomic_positions.png) | The 3,942 records covered 1,689 positions. Ten different changes started at 7,676,040. | Counting positions alone would miss variants that start at the same place. |
+| [3. Classifications](results/figures/clinical_significance.png) | For 952 variants the evidence was inconclusive. For 537, labs reported conflicting classifications. | Limited evidence and disagreement can both leave a question about disease unanswered. |
+| [4. Review process](results/figures/review_status.png) | One submitter gave criteria for 1,745 records. Expert panels reviewed 191, including record 12356. | The review information tells us who evaluated a variant and how they reached a decision. |
+| [5. Predicted effects](results/figures/consequences.png) | Of 250 records with predictions, 87 had only a missense prediction. Another seven had a missense prediction and a second effect. | A missense change replaces an amino acid. That change alone cannot establish whether a variant causes disease. |
 
-The denominator for each full-table count is one record per retained ClinVar Variation ID. A record can summarize multiple submissions. The data describe an archive of reported variants. They cannot estimate population allele frequency, individual cancer risk or treatment response. Review status describes how classifications were evaluated. A predicted molecular consequence cannot establish causation.
+Of the 87 records labeled only missense, ClinVar classified seven as benign and eight as pathogenic. The other records had several different labels, including 34 with uncertain significance. This comparison helped me see why scientists look at more than a protein prediction when they study a variant.
 
-## Run the project
+## How I used Python
 
-Use Python 3.12 on Linux or macOS, or in WSL on Windows. From the project directory, create an isolated environment and install the packages.
+I started with 3,969 TP53 records from the ClinVar file dated December 15, 2026, downloaded on December 22. I used Python to compare the records with the reference sequence on chromosome 17. I [excluded 27 records](data/processed/excluded.csv). Twenty had missing DNA letters, two had unclear letters, four fell outside the region I studied and one showed no change.
+
+I used Ensembl's **Variant Effect Predictor (VEP)** to estimate possible effects for 250 variants. The remaining 3,692 have no prediction in this project. The protein description for record 12356 came directly from ClinVar because that record was outside the sample.
+
+## Sources
+
+- [MedlinePlus Genetics on TP53](https://medlineplus.gov/genetics/gene/tp53/) and [how variants are classified](https://medlineplus.gov/genetics/understanding/mutationsanddisorders/neutralmutations/)
+- [ClinVar data files](https://www.ncbi.nlm.nih.gov/clinvar/docs/ftp_primer/), [record numbers](https://www.ncbi.nlm.nih.gov/clinvar/docs/identifiers/) and [review levels](https://www.ncbi.nlm.nih.gov/clinvar/docs/review_status/)
+- [Reference sequence for chromosome 17](https://www.ncbi.nlm.nih.gov/nuccore/NC_000017.11) and [Ensembl's definitions of predicted effects](https://www.ensembl.org/info/genome/variation/prediction/predicted_data.html)
+
+## Optional technical details
+
+<details>
+<summary>Run the analysis and dashboard</summary>
+
+The saved results above can be read without installing anything. To reproduce them, use Python 3.12 on Linux or macOS, or the Windows Subsystem for Linux. Run these commands from the project directory.
 
 ~~~bash
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-dev.txt
-python -m scripts.pipeline
+python -m scripts.pipeline --out runs/replay
 python -m pytest -q
-streamlit run dashboard.py
+streamlit run dashboard.py -- --run-dir runs/replay
 ~~~
 
-For just the pipeline and dashboard, install [requirements.txt](requirements.txt) instead. The default run needs no network after installation. It rebuilds the CSVs, figures and PDF from [small saved inputs](data/snapshot/). Use `python -m scripts.pipeline --out runs/replay` to leave the published results untouched.
+For the analysis and dashboard alone, [requirements.txt](requirements.txt) is sufficient. Running `python -m scripts.pipeline` without a separate output folder rebuilds the saved tables, figures and report in place from [the saved inputs](data/snapshot/). Both options work offline after installation. The results table uses comma-separated values (CSV).
 
-**Try a two-minute investigation.** Search for `rs11540652` in the sidebar and open **Records**. Compare the three alternate alleles at 7,674,220. Search for Variation ID `12356` to isolate one. Reset, choose **Deletion** and check **Only VEP-annotated records**. The display narrows from 715 to 36. Select a region with the slider to filter all tabs or download just the selected records.
+The dashboard searches record numbers exactly. The ClinVar variation identifier `12356` returns one row. The reference cluster number `rs11540652` returns three rows because several variants share that number. The numeric search `12` returns no rows in this dataset. Text such as `p.Asp49Asn` searches part of a protein or coding change description using Human Genome Variation Society (HGVS) notation. All filters apply together. Selecting the missense term includes every record with that term, including seven with a second prediction.
 
-## Follow the notebooks
+</details>
 
-Run `jupyter lab` in the active environment. The notebooks also contain saved results for reading on GitHub.
+<details>
+<summary>Data checks, predictions and file formats</summary>
 
-1. [Inspect the data and missing values](notebooks/01_data_exploration.ipynb)
-2. [Validate coordinates, alleles and normalization](notebooks/02_data_cleaning.ipynb)
-3. [Compare review status with classifications and replay VEP](notebooks/03_variant_analysis.ipynb)
-4. [Explore position counts at different resolutions](notebooks/04_visualization.ipynb)
+- [Data selection](scripts/data_loader.py) uses the exact TP53 gene symbol and Genome Reference Consortium Human Build 38 (GRCh38). Biopython reads the saved chromosome 17 reference sequence, accession NC_000017.11.
+- [Quality checks](scripts/preprocessing.py) compare the recorded reference letters to the sequence. Positions must fall between 7,661,779 and 7,687,546 inclusive, using the [Ensembl gene boundaries](https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000141510). These rules can exclude nearby changes, large structural changes and records that span several genes.
+- [Variant classification](scripts/variant_classifier.py) trims shared ends and moves insertions and deletions in repeated sequences to the leftmost equivalent position. A single change can include an unchanged neighboring letter to mark its position. The project counts each retained ClinVar variation identifier once and flags duplicate sequences in the [quality report](results/qc.json).
+- [Prediction matching](scripts/annotation.py) uses a repeatable ordering based on a hash of each unique change. The program skips a change if its reference or alternate sequence is longer than 100 letters. In the saved run, 11 exceeded this limit and 3,681 others fell outside the sample. For each of the 250 selected changes, the program checked the genome version, position, sequence and gene before keeping a prediction.
+- All saved predictions use Ensembl release 116 and one shared version of the gene's instructions, called a transcript. The [Matched Annotation from the National Center for Biotechnology Information and the European Molecular Biology Laboratory's European Bioinformatics Institute (MANE) Select](https://www.ncbi.nlm.nih.gov/refseq/MANE/) pair is ENST00000269305 and NM_000546.6. Predictions can differ across transcripts.
+- [Statistics](scripts/statistics.py) keep combined labels together. The [graphs](scripts/visualization.py) and [report](scripts/report.py) group smaller categories under “Other” for readability. [The full summary](results/summary.csv) lists each combination separately.
+- In a [cross-check](results/vcf_crosscheck.json) against ClinVar's Variant Call Format (VCF) data, all 3,925 retained records from that file matched the summary on position, reference, alternate, type, classification and review. The summary had 17 additional records. The files use [different inclusion rules](https://www.ncbi.nlm.nih.gov/clinvar/docs/ftp_primer/).
+- The original column headings appear in the dashboard's Records tab with a guide to their meanings. The four notebooks cover [data exploration](notebooks/01_data_exploration.ipynb), [cleaning](notebooks/02_data_cleaning.ipynb), [variant analysis](notebooks/03_variant_analysis.ipynb) and [visualization](notebooks/04_visualization.ipynb).
 
-## Refresh from public databases
+</details>
+
+<details>
+<summary>Refresh the public data or analyze another ClinVar file</summary>
+
+A refresh downloads the [ClinVar summary](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz), verifies its checksum, fetches the reference sequence and requests predictions in batches of 25. Use a new output folder and allow at least one gigabyte of free space. A new database release can change the results.
 
 ~~~bash
 python -m scripts.pipeline --refresh --out runs/new --vep-count 250
 streamlit run dashboard.py -- --run-dir runs/new
+python -m scripts.pipeline --snapshot runs/new/data/snapshot --out runs/replayed
 ~~~
 
-The refresh downloads [NCBI's compressed ClinVar summary](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz) and [its integrity marker](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz.md5), verifies the download, streams the table and fetches a RefSeq interval. Allow at least 1 GB of free space. The saved run used a 460 MB compressed source. The full raw data stay out of Git. Each output directory includes its own source projection, reference, VEP extract, report, statistics and QC file. Use a new directory to keep prior runs.
-
-The default refresh queries at most 250 unique eligible alleles in batches of 25. Set `--vep-count 0` for no VEP requests. A new release may change records, transcripts and predictions. Replay a completed refresh without contacting the databases with `python -m scripts.pipeline --snapshot runs/new/data/snapshot --out runs/replayed`.
-
-### Start from a local summary or ClinVar VCF
+For local public data, provide a plain or compressed ClinVar summary or [Variant Call Format (VCF) file for build 38](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/). The VCF reader requires a reference build, numeric ClinVar identifiers and the gene information field. The local mode uses the saved reference sequence and makes no prediction requests by default.
 
 ~~~bash
 python -m scripts.pipeline --input data/raw/variant_summary.txt.gz --out runs/local
@@ -65,35 +104,6 @@ python -m scripts.pipeline --input data/raw/clinvar.vcf.gz --out runs/vcf
 python -m scripts.compare . runs/vcf runs/comparison.json
 ~~~
 
-Supply your own copy of the [GRCh38 ClinVar VCF](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/clinvar.vcf.gz) for the second command. A plain or gzip-compressed ClinVar summary or VCF is accepted. Local input uses the bundled reference and sends nothing to Ensembl by default. To request predictions for **public** alleles, add `--vep-count 50`. Only chromosome, position, reference and alternate alleles go into VEP requests. Do not use private or patient data.
+The option `--vep-count 0` disables online predictions during a refresh. A positive count sends chromosome, position and sequence changes to Ensembl. Use only public variant data.
 
-The VCF reader needs a GRCh38 reference declaration, numeric ClinVar IDs and GENEINFO. It skips multigene records and keeps germline CLNSIG and CLNREVSTAT separate. Some NCBI VCFs omit contig declarations, which can produce htslib warnings during sequential reading. An absent or conflicting genome build stops the run.
-
-In the [independent VCF cross-check](results/vcf_crosscheck.json), all 3,925 retained records from the 15 December 2026 VCF agreed with the summary on position, REF, ALT, type, clinical significance and review status. The summary retained 17 more Variation IDs. The files have [different inclusion rules](https://www.ncbi.nlm.nih.gov/clinvar/docs/ftp_primer/). The comparison lists those IDs without inferring a reason for each difference.
-
-## How the pipeline works
-
-| Stage | Method |
-| --- | --- |
-| [Source selection](scripts/data_loader.py) | Read exact TP53 entries, count assemblies separately and use GRCh38 only. Require the VCF position and allele columns together. The summary scan uses bounded memory for the national table. |
-| [Preprocessing](scripts/preprocessing.py) | Check chromosome 17 and the supplied accession. Compare REF with [RefSeq NC_000017.11](https://www.ncbi.nlm.nih.gov/nuccore/NC_000017.11) from bases 7,570,000 through 7,700,000. Keep normalized anchors in the inclusive [Ensembl TP53 interval](https://rest.ensembl.org/lookup/symbol/homo_sapiens/TP53?content-type=application/json) 7,661,779–7,687,546, fixed to ENSG00000141510.21. |
-| [Representation](scripts/variant_classifier.py) | Trim redundant bases and left-align repeat indels. Use SNV for a single-base substitution because a population frequency threshold has not been established. Count pure additions and removals separately from complex replacements. |
-| [Annotation](scripts/annotation.py) | Rank distinct chromosome, position, REF and ALT keys by SHA-256 for a deterministic sample. Skip alleles if REF or ALT exceeds 100 bases. Check the [VEP response](https://rest.ensembl.org/documentation/info/vep_region_post) against the echoed input, allele representation, coordinates, assembly, TP53 gene and MANE Select transcript before joining. |
-| [Statistics](scripts/statistics.py) | Count retained records by type, anchor, reported label, review and annotation status. Count each combination of predicted terms once per matched record. |
-| [Reporting](scripts/visualization.py) | Generate five figures and the PDF directly from the run. Charts group low-count categories for readability. The summary CSV retains every category. |
-
-### Read a result row
-
-- **VariationID** links to a [ClinVar variation record](https://www.ncbi.nlm.nih.gov/clinvar/variation/12356/). **dbSNP** is an optional rsID that can group several alleles.
-- **Position** is a one-based VCF anchor on the forward reference strand. **Reference** and **Alternate** include required padding for indels. **VariantType** describes the allele edit.
-- **ClinicalSignificance** and **ReviewStatus** preserve germline labels. Combined and conflicting assertions remain visible. Missing values become *Unreported*.
-- **AnnotationStatus** distinguishes matched predictions, unsampled alleles, length exclusions and missing MANE matches. Empty prediction fields do not mean benign.
-- **Consequence** joins simultaneous terms with `&`. **Transcript**, **MANE**, **HGVSc**, **HGVSp** and **Impact** contain available Ensembl annotations. The saved run used Ensembl release 116 and the TP53 MANE Select pair ENST00000269305 and NM_000546.6. Transcript choice can affect the result.
-
-### Quality and reproducibility
-
-The [QC manifest](results/qc.json) records missing values, duplicate checks, source columns, version information, dates and checksums. The saved run excluded 20 missing alleles, two ambiguous alleles, four anchors outside the interval and one unchanged allele. Symbolic and multiallelic fields also receive explicit exclusion reasons when encountered. Duplicate Variation IDs keep the first usable record. Distinct IDs sharing one normalized allele are counted independently and flagged in QC.
-
-The exact gene, assembly, anchor and allele filters can exclude flanking or structural changes. The VEP sample excludes 11 long alleles and leaves 3,681 other records unsampled. The included VEP extract stores only the response fields needed for matching and reporting. The tests rebuild the tables offline and check them against the published CSVs. GitHub Actions is configured to run tests and execute the notebooks on pushes and pull requests.
-
-For background, see [ClinVar identifiers](https://www.ncbi.nlm.nih.gov/clinvar/docs/identifiers/), [ClinVar review status](https://www.ncbi.nlm.nih.gov/clinvar/docs/review_status/), [NCBI MANE](https://www.ncbi.nlm.nih.gov/refseq/MANE/) and [Ensembl VEP](https://www.ensembl.org/info/docs/tools/vep/index.html).
+</details>

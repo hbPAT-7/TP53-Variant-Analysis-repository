@@ -68,7 +68,7 @@ def run(out, *, snapshot=BUNDLED, source=None, refresh=False, count=None):
         },
     )
     loader.write_json(results / "qc.json", qc)
-    render(df, qc, out)
+    render(df, qc, out, reference)
     print(
         f"{len(df):,} retained | {len(excluded):,} excluded | "
         f"{vep['matched_alleles']:,} MANE matches | {out.resolve()}"

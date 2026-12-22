@@ -177,3 +177,18 @@ def test_local_input_and_replay(tmp_path):
     assert len(data) == 1 and not qc["vep"]["requested_alleles"]
     actual, _ = run(tmp_path / "second", snapshot=tmp_path / "data/snapshot")
     pd.testing.assert_frame_equal(data, actual)
+
+
+def test_report_categories_and_example(snapshot):
+    from scripts.data_loader import OFFSET
+    from scripts.labels import grouped
+
+    df = pd.read_csv(ROOT / "data/processed/tp53_variants.csv", dtype=str, keep_default_na=False)
+    for field in ("VariantType", "ClinicalSignificance", "ReviewStatus", "Consequence"):
+        assert grouped(df, field).sum() == (250 if field == "Consequence" else len(df))
+    assert grouped(df, "Consequence").tolist() == [87, 38, 31, 27, 9, 58]
+    example = df.loc[df.VariationID == "12356"].iloc[0]
+    assert (example.Position, example.Reference, example.Alternate) == ("7674220", "C", "T")
+    assert example.AnnotationStatus == "Not sampled"
+    k = int(example.Position) - OFFSET
+    assert snapshot[1][k - 4 : k + 5] == "CCTCCGGTT"

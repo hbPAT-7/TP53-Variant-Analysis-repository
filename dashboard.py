@@ -8,9 +8,11 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
+from scripts.labels import label
 from scripts.statistics import counts, positions
 
-st.set_page_config(page_title="TP53 | Variant explorer", page_icon="🧬", layout="wide")
+TITLE = "Analyzing Genetic Variations in the Human TP53 Gene Using Python"
+st.set_page_config(page_title=TITLE, page_icon="🧬", layout="wide")
 parser = argparse.ArgumentParser(add_help=False)
 parser.add_argument("--run-dir", type=Path, default=Path(__file__).resolve().parent)
 ROOT = parser.parse_known_args()[0].run_dir
@@ -22,7 +24,7 @@ def histogram(frame, column, color, key):
     if not len(values):
         st.info("No matching predictions. Broaden your filters to see annotated records.")
         return
-    names = [s.replace("_variant", "").replace("_", " ").replace("&", " + ") for s in values.index]
+    names = [label(s) for s in values.index]
     short = [v if len(v) < 40 else v[:37] + "…" for v in names]
     fig = go.Figure(
         go.Bar(
@@ -73,7 +75,11 @@ with st.sidebar:
     st.header("Filter records")
     st.button("Reset all filters", on_click=clear_filters)
     types = st.multiselect(
-        "Variant type", sorted(df.VariantType.unique()), key="kind", placeholder="All types"
+        "Variant type",
+        sorted(df.VariantType.unique()),
+        format_func=lambda s: "Single nucleotide variant" if s == "SNV" else s,
+        key="kind",
+        placeholder="All types",
     )
     start, end = int(df.Position.min()), int(df.Position.max())
     if start != end:
@@ -92,13 +98,24 @@ with st.sidebar:
         placeholder="All review levels",
         key="review",
     )
-    predicted = st.checkbox("Only VEP-annotated records", key="annotated")
+    predicted = st.checkbox("Only records with predictions", key="annotated")
     terms = sorted({v for entry in df.Consequence for v in entry.split("&") if v})
-    effects = st.multiselect("Predicted consequence", terms, key="effect", placeholder="Any term")
+    effects = st.multiselect(
+        "Predicted effect",
+        terms,
+        format_func=lambda s: s.replace("_variant", "").replace("_", " "),
+        key="effect",
+        placeholder="Any term",
+    )
     query = st.text_input(
-        "Variation ID, rsID or HGVS", key="search", placeholder="e.g. 12356"
+        "Record number or change",
+        key="search",
+        placeholder="12356, rs11540652 or p.Asp49Asn",
+        help="Numbers match a complete ClinVar record number. An rs number matches a full reference cluster number and may return several records. Other text searches the coding and protein descriptions.",
     ).strip()
-    st.caption("Filters apply to all tabs. Multiple terms match any selected consequence.")
+    st.caption(
+        "Numbers and rs codes match exactly. Text can match part of a change description. All tabs use these filters."
+    )
 
 filtered = df.loc[df.Position.between(start, end)]
 for col, choices in (
@@ -115,16 +132,24 @@ if effects:
         filtered.Consequence.map(lambda s: bool(set(s.split("&")) & set(effects)))
     ]
 if query:
-    match = filtered.VariationID.eq(query) | filtered.dbSNP.str.lower().eq(query.lower())
-    for col in ["HGVSc", "HGVSp"]:
-        match |= filtered[col].str.contains(query, regex=False, case=False)
+    # Identifiers and change descriptions have different matching rules.
+    if query.isdecimal():
+        match = filtered.VariationID.eq(query)
+    elif query.lower().startswith("rs"):
+        match = filtered.dbSNP.str.lower().eq(query.lower())
+    else:
+        match = filtered.HGVSc.str.contains(query, regex=False, case=False) | (
+            filtered.HGVSp.str.contains(query, regex=False, case=False)
+        )
     filtered = filtered[match]
 
-st.caption(f"CLINVAR    /    GRCh38    /    CHROMOSOME 17     •     {date}")
-st.title("TP53 variant explorer")
+st.title(TITLE)
 st.write(
-    "Explore reported variants, review status and predicted effects on the MANE Select transcript."
+    "The tumor protein p53 gene (TP53) helps control when cells divide. "
+    "These records show changes in its deoxyribonucleic acid (DNA) sequence. "
+    "Each record describes a variant. Many people can share the same variant."
 )
+st.caption(f"ClinVar  •  Chromosome 17  •  Human reference genome version 38  •  {date}")
 if filtered.empty:
     st.warning("No records match these filters. Clear a filter or reset the selection.")
     st.stop()
@@ -132,7 +157,7 @@ columns = st.columns(4)
 metrics = [
     ("Selected records", len(filtered)),
     ("Distinct positions", filtered.Position.nunique()),
-    ("VEP annotations", int(filtered.Consequence.ne("").sum())),
+    ("Records with predictions", int(filtered.Consequence.ne("").sum())),
     (
         "Conflicting classifications",
         int(filtered.ClinicalSignificance.str.contains("conflict", case=False).sum()),
@@ -141,12 +166,13 @@ metrics = [
 for column, (name, value) in zip(columns, metrics, strict=True):
     column.metric(name, f"{value:,}", border=True)
 variation, evidence, prediction, records = st.tabs(
-    ["Genomic positions", "ClinVar evidence", "VEP consequences", "Records"]
+    ["Genomic positions", "ClinVar evidence", "Predicted effects", "Records"]
 )
 with variation:
     st.subheader("Records at each position")
     st.caption(
-        "Hover for counts or drag across a region to zoom. Use the position slider to filter the other tabs."
+        "Each dot marks a position on chromosome 17. Higher dots show where several different "
+        "changes start at the same place. Use the position slider to filter all tabs."
     )
     loc = positions(filtered)
     plot = go.Figure(
@@ -155,31 +181,41 @@ with variation:
             y=loc.Records,
             mode="markers",
             marker=dict(size=7, opacity=0.72, color=TEAL),
-            hovertemplate="chr17:%{x:,}<br>%{y} records<extra></extra>",
+            hovertemplate="Position %{x:,}<br>%{y} records<extra></extra>",
         )
     )
     plot.update_layout(
         margin=dict(l=15, r=20, t=10, b=10),
         height=285,
-        xaxis=dict(title="GRCh38 position (bp)", tickformat=",d"),
+        xaxis=dict(title="Position on chromosome 17", tickformat=",d"),
         yaxis=dict(title="Records", rangemode="tozero", dtick=1),
     )
     st.plotly_chart(plot, config={"displaylogo": False})
     st.subheader("Variant types")
+    st.caption(
+        "A single nucleotide variant (SNV) replaces one DNA letter. Deletions remove letters, "
+        "insertions add them and complex changes replace longer stretches. The bars compare record counts."
+    )
     histogram(filtered, "VariantType", BLUE, "types")
 with evidence:
-    st.subheader("Reported germline classifications")
+    st.subheader("How labs classified the variants")
+    st.caption(
+        "Germline classifications describe possible links to inherited conditions. "
+        "Uncertain means the evidence is inconclusive. Conflicting means submitters disagreed."
+    )
     histogram(filtered, "ClinicalSignificance", TEAL, "significance")
     st.subheader("Review status")
     st.caption(
-        "The review process and the reported classification are distinct. Conflicting labels stay visible."
+        "This graph shows who evaluated each change and whether they explained their decision. "
+        "A review level cannot tell us how severe a condition is."
     )
     histogram(filtered, "ReviewStatus", BLUE, "reviews")
 with prediction:
-    st.subheader("Consequence combinations")
+    st.subheader("What could change in the gene or protein?")
     st.caption(
-        "Only matched predictions appear here. A plus sign joins terms on the same record. "
-        "Absence of a prediction does not imply a benign allele."
+        "Ensembl’s Variant Effect Predictor estimates possible effects for a subset of records. "
+        "Missense means a building block of the protein may change. A plus sign joins predictions "
+        "for the same record. A blank field means we have no prediction."
     )
     histogram(filtered, "Consequence", RUST, "predictions")
     st.write("Annotation coverage")
@@ -188,8 +224,23 @@ with prediction:
     )
 with records:
     st.subheader(f"{len(filtered):,} of {len(df):,} records")
+    st.caption(
+        "The table uses the original data headings. The file contains only the selected rows."
+    )
+    with st.expander("What do the column names mean?"):
+        st.write(
+            "VariationID is the ClinVar identifier. The Single Nucleotide Polymorphism Database "
+            "(dbSNP) assigns reference numbers beginning with rs. Several changes can share one. "
+            "Assembly identifies the human reference genome, here Genome Reference Consortium Human Build 38 (GRCh38)."
+        )
+        st.write(
+            "Transcript identifies a copy of the gene’s instructions. MANE stands for Matched Annotation "
+            "from the National Center for Biotechnology Information and the European Molecular Biology Laboratory’s European Bioinformatics Institute. "
+            "HGVSc and HGVSp use Human Genome Variation Society notation for coding and protein changes. "
+            "Single nucleotide variants appear as SNV."
+        )
     st.download_button(
-        "Download selected CSV",
+        "Download selected rows as comma-separated values (CSV)",
         filtered.to_csv(index=False).encode(),
         "tp53_selection.csv",
         "text/csv",
@@ -203,16 +254,16 @@ with records:
         column_order=["ClinVar", *filtered.columns],
         column_config={"ClinVar": st.column_config.LinkColumn(display_text="Open")},
     )
-with st.expander("Source and quality checks"):
+with st.expander("Optional technical details and full report"):
     st.write(
-        f"The pipeline retained {qc['retained']:,} of {qc['input_rows']:,} GRCh38 candidates. "
-        "The counts below apply before interactive filtering."
+        f"Python kept {qc['retained']:,} of {qc['input_rows']:,} records before filtering. "
+        "The source details include the Variant Effect Predictor (VEP) settings."
     )
     st.json(
         {"Exclusions": qc["excluded"], "VEP": qc["vep"], "Source": qc["source"]}, expanded=False
     )
     st.download_button(
-        "Download full analysis PDF",
+        "Download the full report",
         (ROOT / "report/final_report.pdf").read_bytes(),
         "final_report.pdf",
         "application/pdf",
