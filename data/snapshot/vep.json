@@ -1,0 +1,5795 @@
+{
+  "count": 250,
+  "date": "2026-12-22",
+  "endpoint": "https://rest.ensembl.org/vep/homo_sapiens/region?mane=1;canonical=1;hgvs=1",
+  "records": [
+    {
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "end": 7668440,
+      "input": "17 7668440 . T C . . .",
+      "seq_region_name": "17",
+      "start": 7668440,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "3_prime_UTR_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.*1169A>G",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/-",
+      "assembly_name": "GRCh38",
+      "end": 7676531,
+      "input": "17 7676530 . AG A . . .",
+      "seq_region_name": "17",
+      "start": 7676531,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.64del",
+          "hgvsp": "ENSP00000269305.4:p.Leu22TyrfsTer22",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/T",
+      "assembly_name": "GRCh38",
+      "end": 7674249,
+      "input": "17 7674249 . A T . . .",
+      "seq_region_name": "17",
+      "start": 7674249,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "stop_gained"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.714T>A",
+          "hgvsp": "ENSP00000269305.4:p.Cys238Ter",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/A",
+      "assembly_name": "GRCh38",
+      "end": 7675190,
+      "input": "17 7675190 . C A . . .",
+      "seq_region_name": "17",
+      "start": 7675190,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.422G>T",
+          "hgvsp": "ENSP00000269305.4:p.Cys141Phe",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "-/G",
+      "assembly_name": "GRCh38",
+      "end": 7675061,
+      "input": "17 7675061 . T TG . . .",
+      "seq_region_name": "17",
+      "start": 7675062,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.550_551insC",
+          "hgvsp": "ENSP00000269305.4:p.Asp184AlafsTer2",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7676215,
+      "input": "17 7676215 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7676215,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "stop_gained"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.154C>T",
+          "hgvsp": "ENSP00000269305.4:p.Gln52Ter",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/A",
+      "assembly_name": "GRCh38",
+      "end": 7673796,
+      "input": "17 7673796 . C A . . .",
+      "seq_region_name": "17",
+      "start": 7673796,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.824G>T",
+          "hgvsp": "ENSP00000269305.4:p.Cys275Phe",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/C",
+      "assembly_name": "GRCh38",
+      "end": 7673798,
+      "input": "17 7673798 . A C . . .",
+      "seq_region_name": "17",
+      "start": 7673798,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.822T>G",
+          "hgvsp": "ENSP00000269305.4:p.Val274=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "-/A",
+      "assembly_name": "GRCh38",
+      "end": 7673220,
+      "input": "17 7673220 . T TA . . .",
+      "seq_region_name": "17",
+      "start": 7673221,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.993+314dup",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "CATCGCTATCTGAG/-",
+      "assembly_name": "GRCh38",
+      "end": 7675066,
+      "input": "17 7675052 . CCATCGCTATCTGAG C . . .",
+      "seq_region_name": "17",
+      "start": 7675053,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant",
+            "splice_region_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.546_559del",
+          "hgvsp": "ENSP00000269305.4:p.Cys182TrpfsTer22",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/G",
+      "assembly_name": "GRCh38",
+      "end": 7676020,
+      "input": "17 7676020 . C G . . .",
+      "seq_region_name": "17",
+      "start": 7676020,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.349G>C",
+          "hgvsp": "ENSP00000269305.4:p.Gly117Arg",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "TCTTGT/-",
+      "assembly_name": "GRCh38",
+      "end": 7675220,
+      "input": "17 7675214 . ATCTTGT A . . .",
+      "seq_region_name": "17",
+      "start": 7675215,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "inframe_deletion"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.392_397del",
+          "hgvsp": "ENSP00000269305.4:p.Asn131_Lys132del",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7675994,
+      "input": "17 7675994 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7675994,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_region_variant",
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.375G>A",
+          "hgvsp": "ENSP00000269305.4:p.Thr125=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/T",
+      "assembly_name": "GRCh38",
+      "end": 7676048,
+      "input": "17 7676048 . G T . . .",
+      "seq_region_name": "17",
+      "start": 7676048,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "stop_gained"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.321C>A",
+          "hgvsp": "ENSP00000269305.4:p.Tyr107Ter",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/T",
+      "assembly_name": "GRCh38",
+      "end": 7676483,
+      "input": "17 7676483 . G T . . .",
+      "seq_region_name": "17",
+      "start": 7676483,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.74+38C>A",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/-",
+      "assembly_name": "GRCh38",
+      "end": 7675111,
+      "input": "17 7675110 . GC G . . .",
+      "seq_region_name": "17",
+      "start": 7675111,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.501del",
+          "hgvsp": "ENSP00000269305.4:p.Gln167HisfsTer3",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/G",
+      "assembly_name": "GRCh38",
+      "end": 7675053,
+      "input": "17 7675053 . C G . . .",
+      "seq_region_name": "17",
+      "start": 7675053,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant",
+            "splice_region_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.559G>C",
+          "hgvsp": "ENSP00000269305.4:p.Gly187Arg",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/C",
+      "assembly_name": "GRCh38",
+      "end": 7676506,
+      "input": "17 7676506 . A C . . .",
+      "seq_region_name": "17",
+      "start": 7676506,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.74+15T>G",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/-",
+      "assembly_name": "GRCh38",
+      "end": 7676041,
+      "input": "17 7676040 . CG C . . .",
+      "seq_region_name": "17",
+      "start": 7676041,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.328del",
+          "hgvsp": "ENSP00000269305.4:p.Arg110ValfsTer13",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/C",
+      "assembly_name": "GRCh38",
+      "end": 7675075,
+      "input": "17 7675075 . A C . . .",
+      "seq_region_name": "17",
+      "start": 7675075,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.537T>G",
+          "hgvsp": "ENSP00000269305.4:p.His179Gln",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/-",
+      "assembly_name": "GRCh38",
+      "end": 7673730,
+      "input": "17 7673729 . GT G . . .",
+      "seq_region_name": "17",
+      "start": 7673730,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.890del",
+          "hgvsp": "ENSP00000269305.4:p.His297ProfsTer48",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/T",
+      "assembly_name": "GRCh38",
+      "end": 7676566,
+      "input": "17 7676566 . A T . . .",
+      "seq_region_name": "17",
+      "start": 7676566,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.29T>A",
+          "hgvsp": "ENSP00000269305.4:p.Val10Asp",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/C",
+      "assembly_name": "GRCh38",
+      "end": 7675150,
+      "input": "17 7675150 . G C . . .",
+      "seq_region_name": "17",
+      "start": 7675150,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.462C>G",
+          "hgvsp": "ENSP00000269305.4:p.Gly154=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "-/GCTTAGTG",
+      "assembly_name": "GRCh38",
+      "end": 7673703,
+      "input": "17 7673703 . C CGCTTAGTG . . .",
+      "seq_region_name": "17",
+      "start": 7673704,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.909_916dup",
+          "hgvsp": "ENSP00000269305.4:p.Arg306ProfsTer42",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "GCTTAGTG"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/A",
+      "assembly_name": "GRCh38",
+      "end": 7673815,
+      "input": "17 7673815 . T A . . .",
+      "seq_region_name": "17",
+      "start": 7673815,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.805A>T",
+          "hgvsp": "ENSP00000269305.4:p.Ser269Cys",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/G",
+      "assembly_name": "GRCh38",
+      "end": 7674262,
+      "input": "17 7674262 . T G . . .",
+      "seq_region_name": "17",
+      "start": 7674262,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.701A>C",
+          "hgvsp": "ENSP00000269305.4:p.Tyr234Ser",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/G",
+      "assembly_name": "GRCh38",
+      "end": 7676224,
+      "input": "17 7676224 . C G . . .",
+      "seq_region_name": "17",
+      "start": 7676224,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.145G>C",
+          "hgvsp": "ENSP00000269305.4:p.Asp49His",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7673555,
+      "input": "17 7673555 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7673555,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.973G>A",
+          "hgvsp": "ENSP00000269305.4:p.Gly325Arg",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/G",
+      "assembly_name": "GRCh38",
+      "end": 7674892,
+      "input": "17 7674892 . T G . . .",
+      "seq_region_name": "17",
+      "start": 7674892,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.639A>C",
+          "hgvsp": "ENSP00000269305.4:p.Arg213=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "end": 7676209,
+      "input": "17 7676209 . A G . . .",
+      "seq_region_name": "17",
+      "start": 7676209,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.160T>C",
+          "hgvsp": "ENSP00000269305.4:p.Phe54Leu",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "end": 7674855,
+      "input": "17 7674855 . A G . . .",
+      "seq_region_name": "17",
+      "start": 7674855,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_donor_region_variant",
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.672+4T>C",
+          "hgvsp": null,
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/-",
+      "assembly_name": "GRCh38",
+      "end": 7674866,
+      "input": "17 7674865 . CG C . . .",
+      "seq_region_name": "17",
+      "start": 7674866,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.665del",
+          "hgvsp": "ENSP00000269305.4:p.Pro222ArgfsTer25",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7673793,
+      "input": "17 7673793 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7673793,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.827C>T",
+          "hgvsp": "ENSP00000269305.4:p.Ala276Val",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/C",
+      "assembly_name": "GRCh38",
+      "end": 7670667,
+      "input": "17 7670667 . A C . . .",
+      "seq_region_name": "17",
+      "start": 7670667,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1042T>G",
+          "hgvsp": "ENSP00000269305.4:p.Leu348Val",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "end": 7670601,
+      "input": "17 7670601 . T C . . .",
+      "seq_region_name": "17",
+      "start": 7670601,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_region_variant",
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1100+8A>G",
+          "hgvsp": null,
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/T",
+      "assembly_name": "GRCh38",
+      "end": 7676574,
+      "input": "17 7676574 . A T . . .",
+      "seq_region_name": "17",
+      "start": 7676574,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.21T>A",
+          "hgvsp": "ENSP00000269305.4:p.Asp7Glu",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7676102,
+      "input": "17 7676102 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7676102,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.267C>T",
+          "hgvsp": "ENSP00000269305.4:p.Pro89=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "TG/-",
+      "assembly_name": "GRCh38",
+      "end": 7675113,
+      "input": "17 7675111 . CTG C . . .",
+      "seq_region_name": "17",
+      "start": 7675112,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.499_500del",
+          "hgvsp": "ENSP00000269305.4:p.Gln167AlafsTer13",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/-",
+      "assembly_name": "GRCh38",
+      "end": 7674175,
+      "input": "17 7674174 . TC T . . .",
+      "seq_region_name": "17",
+      "start": 7674175,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_donor_region_variant",
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.782+6del",
+          "hgvsp": null,
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7673731,
+      "input": "17 7673731 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7673731,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.889C>T",
+          "hgvsp": "ENSP00000269305.4:p.His297Tyr",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7676178,
+      "input": "17 7676178 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7676178,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.191C>T",
+          "hgvsp": "ENSP00000269305.4:p.Pro64Leu",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/G",
+      "assembly_name": "GRCh38",
+      "end": 7676274,
+      "input": "17 7676274 . T G . . .",
+      "seq_region_name": "17",
+      "start": 7676274,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_acceptor_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.97-2A>C",
+          "hgvsp": null,
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/-",
+      "assembly_name": "GRCh38",
+      "end": 7674213,
+      "input": "17 7674212 . TG T . . .",
+      "seq_region_name": "17",
+      "start": 7674213,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.750del",
+          "hgvsp": "ENSP00000269305.4:p.Ile251SerfsTer94",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "-/G",
+      "assembly_name": "GRCh38",
+      "end": 7675271,
+      "input": "17 7675271 . A AG . . .",
+      "seq_region_name": "17",
+      "start": 7675272,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.376-36dup",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "GACTGCTTGTAGATGGCCATG/-",
+      "assembly_name": "GRCh38",
+      "end": 7675135,
+      "input": "17 7675114 . TGACTGCTTGTAGATGGCCATG T . . .",
+      "seq_region_name": "17",
+      "start": 7675115,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "inframe_deletion"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.477_497del",
+          "hgvsp": "ENSP00000269305.4:p.Met160_Ser166del",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/C",
+      "assembly_name": "GRCh38",
+      "end": 7687450,
+      "input": "17 7687450 . G C . . .",
+      "seq_region_name": "17",
+      "start": 7687450,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "5_prime_UTR_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.-102C>G",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7675993,
+      "input": "17 7675993 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7675993,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_donor_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.375+1G>A",
+          "hgvsp": null,
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/G",
+      "assembly_name": "GRCh38",
+      "end": 7673569,
+      "input": "17 7673569 . T G . . .",
+      "seq_region_name": "17",
+      "start": 7673569,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.959A>C",
+          "hgvsp": "ENSP00000269305.4:p.Lys320Thr",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "GGG/-",
+      "assembly_name": "GRCh38",
+      "end": 7676494,
+      "input": "17 7676491 . TGGG T . . .",
+      "seq_region_name": "17",
+      "start": 7676492,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.74+27_74+29del",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7675187,
+      "input": "17 7675187 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7675187,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.425C>T",
+          "hgvsp": "ENSP00000269305.4:p.Pro142Leu",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/T",
+      "assembly_name": "GRCh38",
+      "end": 7670669,
+      "input": "17 7670669 . G T . . .",
+      "seq_region_name": "17",
+      "start": 7670669,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1040C>A",
+          "hgvsp": "ENSP00000269305.4:p.Ala347Asp",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "end": 7674925,
+      "input": "17 7674925 . A G . . .",
+      "seq_region_name": "17",
+      "start": 7674925,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.606T>C",
+          "hgvsp": "ENSP00000269305.4:p.Arg202=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/C",
+      "assembly_name": "GRCh38",
+      "end": 7675140,
+      "input": "17 7675140 . G C . . .",
+      "seq_region_name": "17",
+      "start": 7675140,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.472C>G",
+          "hgvsp": "ENSP00000269305.4:p.Arg158Gly",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "end": 7673322,
+      "input": "17 7673322 . T C . . .",
+      "seq_region_name": "17",
+      "start": 7673322,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.993+213A>G",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7676620,
+      "input": "17 7676620 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7676620,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_region_variant",
+            "5_prime_UTR_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.-26G>A",
+          "hgvsp": null,
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "end": 7673607,
+      "input": "17 7673607 . T C . . .",
+      "seq_region_name": "17",
+      "start": 7673607,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_region_variant",
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.921A>G",
+          "hgvsp": "ENSP00000269305.4:p.Ala307=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7673669,
+      "input": "17 7673669 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7673669,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.919+32G>A",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "CTTG/-",
+      "assembly_name": "GRCh38",
+      "end": 7673750,
+      "input": "17 7673746 . TCTTG T . . .",
+      "seq_region_name": "17",
+      "start": 7673747,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.870_873del",
+          "hgvsp": "ENSP00000269305.4:p.Lys292GlyfsTer52",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/A",
+      "assembly_name": "GRCh38",
+      "end": 7674291,
+      "input": "17 7674291 . C A . . .",
+      "seq_region_name": "17",
+      "start": 7674291,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_acceptor_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.673-1G>T",
+          "hgvsp": null,
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "CA/-",
+      "assembly_name": "GRCh38",
+      "end": 7674923,
+      "input": "17 7674921 . CCA C . . .",
+      "seq_region_name": "17",
+      "start": 7674922,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.608_609del",
+          "hgvsp": "ENSP00000269305.4:p.Val203GlyfsTer5",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/C",
+      "assembly_name": "GRCh38",
+      "end": 7673547,
+      "input": "17 7673547 . A C . . .",
+      "seq_region_name": "17",
+      "start": 7673547,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "stop_gained"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.981T>G",
+          "hgvsp": "ENSP00000269305.4:p.Tyr327Ter",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/C",
+      "assembly_name": "GRCh38",
+      "end": 7674278,
+      "input": "17 7674278 . A C . . .",
+      "seq_region_name": "17",
+      "start": 7674278,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.685T>G",
+          "hgvsp": "ENSP00000269305.4:p.Cys229Gly",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7670679,
+      "input": "17 7670679 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7670679,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1030C>T",
+          "hgvsp": "ENSP00000269305.4:p.Leu344=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7669642,
+      "input": "17 7669642 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7669642,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1149C>T",
+          "hgvsp": "ENSP00000269305.4:p.Leu383=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/C",
+      "assembly_name": "GRCh38",
+      "end": 7675176,
+      "input": "17 7675176 . A C . . .",
+      "seq_region_name": "17",
+      "start": 7675176,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.436T>G",
+          "hgvsp": "ENSP00000269305.4:p.Trp146Gly",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "-/T",
+      "assembly_name": "GRCh38",
+      "end": 7676172,
+      "input": "17 7676172 . A AT . . .",
+      "seq_region_name": "17",
+      "start": 7676173,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.196dup",
+          "hgvsp": "ENSP00000269305.4:p.Met66AsnfsTer83",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7673792,
+      "input": "17 7673792 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7673792,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.828C>T",
+          "hgvsp": "ENSP00000269305.4:p.Ala276=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "-/G",
+      "assembly_name": "GRCh38",
+      "end": 7675197,
+      "input": "17 7675197 . T TG . . .",
+      "seq_region_name": "17",
+      "start": 7675198,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.414dup",
+          "hgvsp": "ENSP00000269305.4:p.Lys139GlnfsTer10",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/T",
+      "assembly_name": "GRCh38",
+      "end": 7674946,
+      "input": "17 7674946 . G T . . .",
+      "seq_region_name": "17",
+      "start": 7674946,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.585C>A",
+          "hgvsp": "ENSP00000269305.4:p.Ile195=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/A",
+      "assembly_name": "GRCh38",
+      "end": 7673781,
+      "input": "17 7673781 . C A . . .",
+      "seq_region_name": "17",
+      "start": 7673781,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.839G>T",
+          "hgvsp": "ENSP00000269305.4:p.Arg280Ile",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7673761,
+      "input": "17 7673761 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7673761,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.859G>A",
+          "hgvsp": "ENSP00000269305.4:p.Glu287Lys",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/C",
+      "assembly_name": "GRCh38",
+      "end": 7675096,
+      "input": "17 7675096 . A C . . .",
+      "seq_region_name": "17",
+      "start": 7675096,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.516T>G",
+          "hgvsp": "ENSP00000269305.4:p.Val172=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/G",
+      "assembly_name": "GRCh38",
+      "end": 7669692,
+      "input": "17 7669692 . T G . . .",
+      "seq_region_name": "17",
+      "start": 7669692,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_acceptor_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1101-2A>C",
+          "hgvsp": null,
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/-",
+      "assembly_name": "GRCh38",
+      "end": 7676264,
+      "input": "17 7676263 . GC G . . .",
+      "seq_region_name": "17",
+      "start": 7676264,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.105del",
+          "hgvsp": "ENSP00000269305.4:p.Leu35PhefsTer9",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "end": 7673681,
+      "input": "17 7673681 . T C . . .",
+      "seq_region_name": "17",
+      "start": 7673681,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.919+20A>G",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7669633,
+      "input": "17 7669633 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7669633,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1158G>A",
+          "hgvsp": "ENSP00000269305.4:p.Lys386=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "end": 7669617,
+      "input": "17 7669617 . A G . . .",
+      "seq_region_name": "17",
+      "start": 7669617,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1174T>C",
+          "hgvsp": "ENSP00000269305.4:p.Ser392Pro",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/A",
+      "assembly_name": "GRCh38",
+      "end": 7674290,
+      "input": "17 7674290 . C A . . .",
+      "seq_region_name": "17",
+      "start": 7674290,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant",
+            "splice_region_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.673G>T",
+          "hgvsp": "ENSP00000269305.4:p.Val225Phe",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "GGGGGTGT/-",
+      "assembly_name": "GRCh38",
+      "end": 7675164,
+      "input": "17 7675156 . CGGGGGTGT C . . .",
+      "seq_region_name": "17",
+      "start": 7675157,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.448_455del",
+          "hgvsp": "ENSP00000269305.4:p.Thr150AlafsTer28",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7675057,
+      "input": "17 7675057 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7675057,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.555C>T",
+          "hgvsp": "ENSP00000269305.4:p.Ser185=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/C",
+      "assembly_name": "GRCh38",
+      "end": 7674875,
+      "input": "17 7674875 . G C . . .",
+      "seq_region_name": "17",
+      "start": 7674875,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.656C>G",
+          "hgvsp": "ENSP00000269305.4:p.Pro219Arg",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "end": 7670632,
+      "input": "17 7670632 . T C . . .",
+      "seq_region_name": "17",
+      "start": 7670632,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1077A>G",
+          "hgvsp": "ENSP00000269305.4:p.Pro359=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7674228,
+      "input": "17 7674228 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7674228,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.735C>T",
+          "hgvsp": "ENSP00000269305.4:p.Gly245=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "CC/-",
+      "assembly_name": "GRCh38",
+      "end": 7676514,
+      "input": "17 7676512 . TCC T . . .",
+      "seq_region_name": "17",
+      "start": 7676513,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_region_variant",
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.74+7_74+8del",
+          "hgvsp": null,
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "GGCA/-",
+      "assembly_name": "GRCh38",
+      "end": 7675191,
+      "input": "17 7675187 . GGGCA G . . .",
+      "seq_region_name": "17",
+      "start": 7675188,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.421_424del",
+          "hgvsp": "ENSP00000269305.4:p.Cys141LeufsTer28",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7676009,
+      "input": "17 7676009 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7676009,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.360G>A",
+          "hgvsp": "ENSP00000269305.4:p.Lys120=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "end": 7676367,
+      "input": "17 7676367 . A G . . .",
+      "seq_region_name": "17",
+      "start": 7676367,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.96+15T>C",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/A",
+      "assembly_name": "GRCh38",
+      "end": 7676273,
+      "input": "17 7676273 . C A . . .",
+      "seq_region_name": "17",
+      "start": 7676273,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_acceptor_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.97-1G>T",
+          "hgvsp": null,
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/G",
+      "assembly_name": "GRCh38",
+      "end": 7676533,
+      "input": "17 7676533 . T G . . .",
+      "seq_region_name": "17",
+      "start": 7676533,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.62A>C",
+          "hgvsp": "ENSP00000269305.4:p.Asp21Ala",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7676127,
+      "input": "17 7676127 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7676127,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.242C>T",
+          "hgvsp": "ENSP00000269305.4:p.Thr81Ile",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/G",
+      "assembly_name": "GRCh38",
+      "end": 7673521,
+      "input": "17 7673521 . C G . . .",
+      "seq_region_name": "17",
+      "start": 7673521,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.993+14G>C",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "end": 7675209,
+      "input": "17 7675209 . A G . . .",
+      "seq_region_name": "17",
+      "start": 7675209,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.403T>C",
+          "hgvsp": "ENSP00000269305.4:p.Cys135Arg",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7676518,
+      "input": "17 7676518 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7676518,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_donor_region_variant",
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.74+3G>A",
+          "hgvsp": null,
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7673856,
+      "input": "17 7673856 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7673856,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.783-19C>T",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "end": 7675251,
+      "input": "17 7675251 . A G . . .",
+      "seq_region_name": "17",
+      "start": 7675251,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_polypyrimidine_tract_variant",
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.376-15T>C",
+          "hgvsp": null,
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7669678,
+      "input": "17 7669678 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7669678,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1113C>T",
+          "hgvsp": "ENSP00000269305.4:p.Ser371=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "end": 7674299,
+      "input": "17 7674299 . T C . . .",
+      "seq_region_name": "17",
+      "start": 7674299,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_polypyrimidine_tract_variant",
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.673-9A>G",
+          "hgvsp": null,
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "GTT/-",
+      "assembly_name": "GRCh38",
+      "end": 7676390,
+      "input": "17 7676387 . CGTT C . . .",
+      "seq_region_name": "17",
+      "start": 7676388,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "inframe_deletion"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.88_90del",
+          "hgvsp": "ENSP00000269305.4:p.Asn30del",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/T",
+      "assembly_name": "GRCh38",
+      "end": 7674273,
+      "input": "17 7674273 . G T . . .",
+      "seq_region_name": "17",
+      "start": 7674273,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.690C>A",
+          "hgvsp": "ENSP00000269305.4:p.Thr230=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "end": 7676213,
+      "input": "17 7676213 . T C . . .",
+      "seq_region_name": "17",
+      "start": 7676213,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.156A>G",
+          "hgvsp": "ENSP00000269305.4:p.Gln52=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "-/A",
+      "assembly_name": "GRCh38",
+      "end": 7673809,
+      "input": "17 7673809 . C CA . . .",
+      "seq_region_name": "17",
+      "start": 7673810,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.810dup",
+          "hgvsp": "ENSP00000269305.4:p.Glu271Ter",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "end": 7675114,
+      "input": "17 7675114 . T C . . .",
+      "seq_region_name": "17",
+      "start": 7675114,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.498A>G",
+          "hgvsp": "ENSP00000269305.4:p.Ser166=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7673824,
+      "input": "17 7673824 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7673824,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.796G>A",
+          "hgvsp": "ENSP00000269305.4:p.Gly266Arg",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7676254,
+      "input": "17 7676254 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7676254,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.115G>A",
+          "hgvsp": "ENSP00000269305.4:p.Ala39Thr",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/A",
+      "assembly_name": "GRCh38",
+      "end": 7676381,
+      "input": "17 7676381 . C A . . .",
+      "seq_region_name": "17",
+      "start": 7676381,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_donor_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.96+1G>T",
+          "hgvsp": null,
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "GG/CC",
+      "assembly_name": "GRCh38",
+      "end": 7676154,
+      "input": "17 7676153 . GG CC . . .",
+      "seq_region_name": "17",
+      "start": 7676153,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.215_216inv",
+          "hgvsp": "ENSP00000269305.4:p.Pro72Arg",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "CC"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7669612,
+      "input": "17 7669612 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7669612,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1179C>T",
+          "hgvsp": "ENSP00000269305.4:p.Asp393=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7675052,
+      "input": "17 7675052 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7675052,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_donor_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.559+1G>A",
+          "hgvsp": null,
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "end": 7675244,
+      "input": "17 7675244 . A G . . .",
+      "seq_region_name": "17",
+      "start": 7675244,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_region_variant",
+            "splice_polypyrimidine_tract_variant",
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.376-8T>C",
+          "hgvsp": null,
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "end": 7675212,
+      "input": "17 7675212 . A G . . .",
+      "seq_region_name": "17",
+      "start": 7675212,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.400T>C",
+          "hgvsp": "ENSP00000269305.4:p.Phe134Leu",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "end": 7669645,
+      "input": "17 7669645 . T C . . .",
+      "seq_region_name": "17",
+      "start": 7669645,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1146A>G",
+          "hgvsp": "ENSP00000269305.4:p.Lys382=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7676085,
+      "input": "17 7676085 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7676085,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.284C>T",
+          "hgvsp": "ENSP00000269305.4:p.Ser95Phe",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "-/T",
+      "assembly_name": "GRCh38",
+      "end": 7675234,
+      "input": "17 7675234 . G GT . . .",
+      "seq_region_name": "17",
+      "start": 7675235,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "stop_gained",
+            "frameshift_variant",
+            "splice_region_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.377dup",
+          "hgvsp": "ENSP00000269305.4:p.Tyr126Ter",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "-/T",
+      "assembly_name": "GRCh38",
+      "end": 7674196,
+      "input": "17 7674196 . G GT . . .",
+      "seq_region_name": "17",
+      "start": 7674197,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.766dup",
+          "hgvsp": "ENSP00000269305.4:p.Thr256AsnfsTer8",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/T",
+      "assembly_name": "GRCh38",
+      "end": 7674874,
+      "input": "17 7674874 . G T . . .",
+      "seq_region_name": "17",
+      "start": 7674874,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.657C>A",
+          "hgvsp": "ENSP00000269305.4:p.Pro219=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/C",
+      "assembly_name": "GRCh38",
+      "end": 7676585,
+      "input": "17 7676585 . G C . . .",
+      "seq_region_name": "17",
+      "start": 7676585,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.10C>G",
+          "hgvsp": "ENSP00000269305.4:p.Pro4Ala",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "TC/GT",
+      "assembly_name": "GRCh38",
+      "end": 7673764,
+      "input": "17 7673763 . TC GT . . .",
+      "seq_region_name": "17",
+      "start": 7673763,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.856_857delinsAC",
+          "hgvsp": "ENSP00000269305.4:p.Glu286Thr",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "GT"
+        }
+      ]
+    },
+    {
+      "allele_string": "-/CTCATAGGGCAC",
+      "assembly_name": "GRCh38",
+      "end": 7674867,
+      "input": "17 7674867 . G GCTCATAGGGCAC . . .",
+      "seq_region_name": "17",
+      "start": 7674868,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "inframe_insertion"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.652_663dup",
+          "hgvsp": "ENSP00000269305.4:p.Val218_Glu221dup",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "CTCATAGGGCAC"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7675087,
+      "input": "17 7675087 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7675087,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.525C>T",
+          "hgvsp": "ENSP00000269305.4:p.Arg175=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7676139,
+      "input": "17 7676139 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7676139,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.230C>T",
+          "hgvsp": "ENSP00000269305.4:p.Pro77Leu",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7674927,
+      "input": "17 7674927 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7674927,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.604C>T",
+          "hgvsp": "ENSP00000269305.4:p.Arg202Cys",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/C",
+      "assembly_name": "GRCh38",
+      "end": 7674857,
+      "input": "17 7674857 . A C . . .",
+      "seq_region_name": "17",
+      "start": 7674857,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_donor_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.672+2T>G",
+          "hgvsp": null,
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/C",
+      "assembly_name": "GRCh38",
+      "end": 7673799,
+      "input": "17 7673799 . A C . . .",
+      "seq_region_name": "17",
+      "start": 7673799,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.821T>G",
+          "hgvsp": "ENSP00000269305.4:p.Val274Gly",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7673287,
+      "input": "17 7673287 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7673287,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.993+248C>T",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/A",
+      "assembly_name": "GRCh38",
+      "end": 7675986,
+      "input": "17 7675986 . C A . . .",
+      "seq_region_name": "17",
+      "start": 7675986,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_region_variant",
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.375+8G>T",
+          "hgvsp": null,
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/A",
+      "assembly_name": "GRCh38",
+      "end": 7675041,
+      "input": "17 7675041 . C A . . .",
+      "seq_region_name": "17",
+      "start": 7675041,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.559+12G>T",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/G",
+      "assembly_name": "GRCh38",
+      "end": 7676184,
+      "input": "17 7676184 . T G . . .",
+      "seq_region_name": "17",
+      "start": 7676184,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.185A>C",
+          "hgvsp": "ENSP00000269305.4:p.Glu62Ala",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7676047,
+      "input": "17 7676047 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7676047,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.322G>A",
+          "hgvsp": "ENSP00000269305.4:p.Gly108Ser",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "end": 7673870,
+      "input": "17 7673870 . A G . . .",
+      "seq_region_name": "17",
+      "start": 7673870,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.783-33T>C",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/C",
+      "assembly_name": "GRCh38",
+      "end": 7676269,
+      "input": "17 7676269 . G C . . .",
+      "seq_region_name": "17",
+      "start": 7676269,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.100C>G",
+          "hgvsp": "ENSP00000269305.4:p.Pro34Ala",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/-",
+      "assembly_name": "GRCh38",
+      "end": 7674860,
+      "input": "17 7674859 . CT C . . .",
+      "seq_region_name": "17",
+      "start": 7674860,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant",
+            "splice_region_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.671del",
+          "hgvsp": "ENSP00000269305.4:p.Glu224GlyfsTer23",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7669689,
+      "input": "17 7669689 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7669689,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant",
+            "splice_region_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1102C>T",
+          "hgvsp": "ENSP00000269305.4:p.His368Tyr",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7673830,
+      "input": "17 7673830 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7673830,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.790C>T",
+          "hgvsp": "ENSP00000269305.4:p.Leu264=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/G",
+      "assembly_name": "GRCh38",
+      "end": 7676513,
+      "input": "17 7676513 . C G . . .",
+      "seq_region_name": "17",
+      "start": 7676513,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_region_variant",
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.74+8G>C",
+          "hgvsp": null,
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/-",
+      "assembly_name": "GRCh38",
+      "end": 7675114,
+      "input": "17 7675113 . GT G . . .",
+      "seq_region_name": "17",
+      "start": 7675114,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.498del",
+          "hgvsp": "ENSP00000269305.4:p.Gln167SerfsTer3",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/T",
+      "assembly_name": "GRCh38",
+      "end": 7674963,
+      "input": "17 7674963 . G T . . .",
+      "seq_region_name": "17",
+      "start": 7674963,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.568C>A",
+          "hgvsp": "ENSP00000269305.4:p.Pro190Thr",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7673601,
+      "input": "17 7673601 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7673601,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.927C>T",
+          "hgvsp": "ENSP00000269305.4:p.Pro309=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7676450,
+      "input": "17 7676450 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7676450,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.75-47G>A",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7670659,
+      "input": "17 7670659 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7670659,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1050C>T",
+          "hgvsp": "ENSP00000269305.4:p.Leu350=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7670631,
+      "input": "17 7670631 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7670631,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1078G>A",
+          "hgvsp": "ENSP00000269305.4:p.Gly360Arg",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7673787,
+      "input": "17 7673787 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7673787,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.833C>T",
+          "hgvsp": "ENSP00000269305.4:p.Pro278Leu",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "end": 7670644,
+      "input": "17 7670644 . A G . . .",
+      "seq_region_name": "17",
+      "start": 7670644,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1065T>C",
+          "hgvsp": "ENSP00000269305.4:p.Ala355=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/C",
+      "assembly_name": "GRCh38",
+      "end": 7675161,
+      "input": "17 7675161 . G C . . .",
+      "seq_region_name": "17",
+      "start": 7675161,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.451C>G",
+          "hgvsp": "ENSP00000269305.4:p.Pro151Ala",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7673223,
+      "input": "17 7673223 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7673223,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.993+312C>T",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "end": 7676378,
+      "input": "17 7676378 . T C . . .",
+      "seq_region_name": "17",
+      "start": 7676378,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_donor_region_variant",
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.96+4A>G",
+          "hgvsp": null,
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/-",
+      "assembly_name": "GRCh38",
+      "end": 7674879,
+      "input": "17 7674878 . AC A . . .",
+      "seq_region_name": "17",
+      "start": 7674879,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.652del",
+          "hgvsp": "ENSP00000269305.4:p.Val218CysfsTer29",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7676258,
+      "input": "17 7676258 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7676258,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.111C>T",
+          "hgvsp": "ENSP00000269305.4:p.Ser37=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "CAGGGCAGG/-",
+      "assembly_name": "GRCh38",
+      "end": 7675193,
+      "input": "17 7675184 . ACAGGGCAGG A . . .",
+      "seq_region_name": "17",
+      "start": 7675185,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "inframe_deletion"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.419_427del",
+          "hgvsp": "ENSP00000269305.4:p.Thr140_Val143delinsMet",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7676224,
+      "input": "17 7676224 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7676224,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.145G>A",
+          "hgvsp": "ENSP00000269305.4:p.Asp49Asn",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/G",
+      "assembly_name": "GRCh38",
+      "end": 7670715,
+      "input": "17 7670715 . T G . . .",
+      "seq_region_name": "17",
+      "start": 7670715,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant",
+            "splice_region_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.994A>C",
+          "hgvsp": "ENSP00000269305.4:p.Ile332Leu",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "CCTCCAGGTCCCCA/-",
+      "assembly_name": "GRCh38",
+      "end": 7676346,
+      "input": "17 7676332 . CCCTCCAGGTCCCCA C . . .",
+      "seq_region_name": "17",
+      "start": 7676333,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.96+36_96+49del",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7673541,
+      "input": "17 7673541 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7673541,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.987C>T",
+          "hgvsp": "ENSP00000269305.4:p.Thr329=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "end": 7670596,
+      "input": "17 7670596 . T C . . .",
+      "seq_region_name": "17",
+      "start": 7670596,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1100+13A>G",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/C",
+      "assembly_name": "GRCh38",
+      "end": 7676153,
+      "input": "17 7676153 . G C . . .",
+      "seq_region_name": "17",
+      "start": 7676153,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.216C>G",
+          "hgvsp": "ENSP00000269305.4:p.Pro72=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7676160,
+      "input": "17 7676160 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7676160,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.209C>T",
+          "hgvsp": "ENSP00000269305.4:p.Ala70Val",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "end": 7676552,
+      "input": "17 7676552 . T C . . .",
+      "seq_region_name": "17",
+      "start": 7676552,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.43A>G",
+          "hgvsp": "ENSP00000269305.4:p.Ser15Gly",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/A",
+      "assembly_name": "GRCh38",
+      "end": 7667910,
+      "input": "17 7667910 . C A . . .",
+      "seq_region_name": "17",
+      "start": 7667910,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": null,
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/C",
+      "assembly_name": "GRCh38",
+      "end": 7673704,
+      "input": "17 7673704 . G C . . .",
+      "seq_region_name": "17",
+      "start": 7673704,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.916C>G",
+          "hgvsp": "ENSP00000269305.4:p.Arg306Gly",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "end": 7670675,
+      "input": "17 7670675 . T C . . .",
+      "seq_region_name": "17",
+      "start": 7670675,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1034A>G",
+          "hgvsp": "ENSP00000269305.4:p.Asn345Ser",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "-/AG",
+      "assembly_name": "GRCh38",
+      "end": 7674281,
+      "input": "17 7674281 . C CAG . . .",
+      "seq_region_name": "17",
+      "start": 7674282,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.680_681dup",
+          "hgvsp": "ENSP00000269305.4:p.Asp228LeufsTer20",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "AG"
+        }
+      ]
+    },
+    {
+      "allele_string": "GGAAA/TTTT",
+      "assembly_name": "GRCh38",
+      "end": 7676045,
+      "input": "17 7676041 . GGAAA TTTT . . .",
+      "seq_region_name": "17",
+      "start": 7676041,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.324_328delinsAAAA",
+          "hgvsp": "ENSP00000269305.4:p.Phe109LysfsTer14",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "TTTT"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7673246,
+      "input": "17 7673246 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7673246,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.993+289G>A",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "end": 7674235,
+      "input": "17 7674235 . A G . . .",
+      "seq_region_name": "17",
+      "start": 7674235,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.728T>C",
+          "hgvsp": "ENSP00000269305.4:p.Met243Thr",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "CGGAAACCGTAGCTGCCCTG/-",
+      "assembly_name": "GRCh38",
+      "end": 7676059,
+      "input": "17 7676039 . ACGGAAACCGTAGCTGCCCTG A . . .",
+      "seq_region_name": "17",
+      "start": 7676040,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.310_329del",
+          "hgvsp": "ENSP00000269305.4:p.Gln104SerfsTer38",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/G",
+      "assembly_name": "GRCh38",
+      "end": 7674860,
+      "input": "17 7674860 . T G . . .",
+      "seq_region_name": "17",
+      "start": 7674860,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant",
+            "splice_region_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.671A>C",
+          "hgvsp": "ENSP00000269305.4:p.Glu224Ala",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/A",
+      "assembly_name": "GRCh38",
+      "end": 7676199,
+      "input": "17 7676199 . T A . . .",
+      "seq_region_name": "17",
+      "start": 7676199,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.170A>T",
+          "hgvsp": "ENSP00000269305.4:p.Asp57Val",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7669614,
+      "input": "17 7669614 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7669614,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1177G>A",
+          "hgvsp": "ENSP00000269305.4:p.Asp393Asn",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "end": 7673847,
+      "input": "17 7673847 . A G . . .",
+      "seq_region_name": "17",
+      "start": 7673847,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_polypyrimidine_tract_variant",
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.783-10T>C",
+          "hgvsp": null,
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/-",
+      "assembly_name": "GRCh38",
+      "end": 7676248,
+      "input": "17 7676247 . TC T . . .",
+      "seq_region_name": "17",
+      "start": 7676248,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.121del",
+          "hgvsp": "ENSP00000269305.4:p.Asp41MetfsTer3",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7674966,
+      "input": "17 7674966 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7674966,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.565G>A",
+          "hgvsp": "ENSP00000269305.4:p.Ala189Thr",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/C",
+      "assembly_name": "GRCh38",
+      "end": 7673853,
+      "input": "17 7673853 . A C . . .",
+      "seq_region_name": "17",
+      "start": 7673853,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_polypyrimidine_tract_variant",
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.783-16T>G",
+          "hgvsp": null,
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "end": 7669640,
+      "input": "17 7669640 . A G . . .",
+      "seq_region_name": "17",
+      "start": 7669640,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1151T>C",
+          "hgvsp": "ENSP00000269305.4:p.Met384Thr",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/T",
+      "assembly_name": "GRCh38",
+      "end": 7676272,
+      "input": "17 7676272 . A T . . .",
+      "seq_region_name": "17",
+      "start": 7676272,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant",
+            "splice_region_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.97T>A",
+          "hgvsp": "ENSP00000269305.4:p.Ser33Thr",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/T",
+      "assembly_name": "GRCh38",
+      "end": 7675146,
+      "input": "17 7675146 . G T . . .",
+      "seq_region_name": "17",
+      "start": 7675146,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.466C>A",
+          "hgvsp": "ENSP00000269305.4:p.Arg156Ser",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "end": 7673833,
+      "input": "17 7673833 . T C . . .",
+      "seq_region_name": "17",
+      "start": 7673833,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.787A>G",
+          "hgvsp": "ENSP00000269305.4:p.Asn263Asp",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7674252,
+      "input": "17 7674252 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7674252,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.711G>A",
+          "hgvsp": "ENSP00000269305.4:p.Met237Ile",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/-",
+      "assembly_name": "GRCh38",
+      "end": 7676509,
+      "input": "17 7676508 . TG T . . .",
+      "seq_region_name": "17",
+      "start": 7676509,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.74+12del",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/G",
+      "assembly_name": "GRCh38",
+      "end": 7674177,
+      "input": "17 7674177 . T G . . .",
+      "seq_region_name": "17",
+      "start": 7674177,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_donor_region_variant",
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.782+4A>C",
+          "hgvsp": null,
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7673712,
+      "input": "17 7673712 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7673712,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.908G>A",
+          "hgvsp": "ENSP00000269305.4:p.Ser303Asn",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/G",
+      "assembly_name": "GRCh38",
+      "end": 7676126,
+      "input": "17 7676126 . T G . . .",
+      "seq_region_name": "17",
+      "start": 7676126,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.243A>C",
+          "hgvsp": "ENSP00000269305.4:p.Thr81=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "GC/AG",
+      "assembly_name": "GRCh38",
+      "end": 7675120,
+      "input": "17 7675119 . GC AG . . .",
+      "seq_region_name": "17",
+      "start": 7675119,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "stop_gained"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.492_493delinsCT",
+          "hgvsp": "ENSP00000269305.4:p.Lys164_Gln165delinsAsnTer",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "AG"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/T",
+      "assembly_name": "GRCh38",
+      "end": 7674914,
+      "input": "17 7674914 . A T . . .",
+      "seq_region_name": "17",
+      "start": 7674914,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "stop_gained"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.617T>A",
+          "hgvsp": "ENSP00000269305.4:p.Leu206Ter",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/G",
+      "assembly_name": "GRCh38",
+      "end": 7666193,
+      "input": "17 7666193 . C G . . .",
+      "seq_region_name": "17",
+      "start": 7666193,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": null,
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/T",
+      "assembly_name": "GRCh38",
+      "end": 7674980,
+      "input": "17 7674980 . A T . . .",
+      "seq_region_name": "17",
+      "start": 7674980,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_polypyrimidine_tract_variant",
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.560-9T>A",
+          "hgvsp": null,
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/T",
+      "assembly_name": "GRCh38",
+      "end": 7676291,
+      "input": "17 7676291 . A T . . .",
+      "seq_region_name": "17",
+      "start": 7676291,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.97-19T>A",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/C",
+      "assembly_name": "GRCh38",
+      "end": 7676125,
+      "input": "17 7676125 . G C . . .",
+      "seq_region_name": "17",
+      "start": 7676125,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.244C>G",
+          "hgvsp": "ENSP00000269305.4:p.Pro82Ala",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7673765,
+      "input": "17 7673765 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7673765,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.855G>A",
+          "hgvsp": "ENSP00000269305.4:p.Glu285=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "end": 7673708,
+      "input": "17 7673708 . A G . . .",
+      "seq_region_name": "17",
+      "start": 7673708,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.912T>C",
+          "hgvsp": "ENSP00000269305.4:p.Thr304=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/C",
+      "assembly_name": "GRCh38",
+      "end": 7673593,
+      "input": "17 7673593 . G C . . .",
+      "seq_region_name": "17",
+      "start": 7673593,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.935C>G",
+          "hgvsp": "ENSP00000269305.4:p.Thr312Ser",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7673709,
+      "input": "17 7673709 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7673709,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.911C>T",
+          "hgvsp": "ENSP00000269305.4:p.Thr304Ile",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/A",
+      "assembly_name": "GRCh38",
+      "end": 7673696,
+      "input": "17 7673696 . C A . . .",
+      "seq_region_name": "17",
+      "start": 7673696,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_donor_5th_base_variant",
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.919+5G>T",
+          "hgvsp": null,
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7675255,
+      "input": "17 7675255 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7675255,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.376-19C>T",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7676115,
+      "input": "17 7676115 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7676115,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.254C>T",
+          "hgvsp": "ENSP00000269305.4:p.Pro85Leu",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "end": 7676050,
+      "input": "17 7676050 . A G . . .",
+      "seq_region_name": "17",
+      "start": 7676050,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.319T>C",
+          "hgvsp": "ENSP00000269305.4:p.Tyr107His",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7673802,
+      "input": "17 7673802 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7673802,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.818G>A",
+          "hgvsp": "ENSP00000269305.4:p.Arg273His",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7675146,
+      "input": "17 7675146 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7675146,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.466C>T",
+          "hgvsp": "ENSP00000269305.4:p.Arg156Cys",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/A",
+      "assembly_name": "GRCh38",
+      "end": 7673610,
+      "input": "17 7673610 . T A . . .",
+      "seq_region_name": "17",
+      "start": 7673610,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_acceptor_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.920-2A>T",
+          "hgvsp": null,
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "end": 7669662,
+      "input": "17 7669662 . T C . . .",
+      "seq_region_name": "17",
+      "start": 7669662,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1129A>G",
+          "hgvsp": "ENSP00000269305.4:p.Thr377Ala",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "CG/-",
+      "assembly_name": "GRCh38",
+      "end": 7676121,
+      "input": "17 7676119 . CCG C . . .",
+      "seq_region_name": "17",
+      "start": 7676120,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.248_249del",
+          "hgvsp": "ENSP00000269305.4:p.Ala83GlyfsTer65",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "-/GTGT",
+      "assembly_name": "GRCh38",
+      "end": 7676124,
+      "input": "17 7676124 . G GGTGT . . .",
+      "seq_region_name": "17",
+      "start": 7676125,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.241_244dup",
+          "hgvsp": "ENSP00000269305.4:p.Pro82HisfsTer68",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "GTGT"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/T",
+      "assembly_name": "GRCh38",
+      "end": 7669660,
+      "input": "17 7669660 . G T . . .",
+      "seq_region_name": "17",
+      "start": 7669660,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1131C>A",
+          "hgvsp": "ENSP00000269305.4:p.Thr377=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7675083,
+      "input": "17 7675083 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7675083,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.529C>T",
+          "hgvsp": "ENSP00000269305.4:p.Pro177Ser",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "end": 7674292,
+      "input": "17 7674292 . T C . . .",
+      "seq_region_name": "17",
+      "start": 7674292,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_acceptor_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.673-2A>G",
+          "hgvsp": null,
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/A",
+      "assembly_name": "GRCh38",
+      "end": 7676274,
+      "input": "17 7676274 . T A . . .",
+      "seq_region_name": "17",
+      "start": 7676274,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_acceptor_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.97-2A>T",
+          "hgvsp": null,
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "GG/TC",
+      "assembly_name": "GRCh38",
+      "end": 7676154,
+      "input": "17 7676153 . GG TC . . .",
+      "seq_region_name": "17",
+      "start": 7676153,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.215_216delinsGA",
+          "hgvsp": "ENSP00000269305.4:p.Pro72Arg",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "TC"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/G",
+      "assembly_name": "GRCh38",
+      "end": 7673762,
+      "input": "17 7673762 . T G . . .",
+      "seq_region_name": "17",
+      "start": 7673762,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.858A>C",
+          "hgvsp": "ENSP00000269305.4:p.Glu286Asp",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "TCT/-",
+      "assembly_name": "GRCh38",
+      "end": 7673782,
+      "input": "17 7673779 . CTCT C . . .",
+      "seq_region_name": "17",
+      "start": 7673780,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "inframe_deletion"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.838_840del",
+          "hgvsp": "ENSP00000269305.4:p.Arg280del",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7676133,
+      "input": "17 7676133 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7676133,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.236C>T",
+          "hgvsp": "ENSP00000269305.4:p.Ala79Val",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/G",
+      "assembly_name": "GRCh38",
+      "end": 7673839,
+      "input": "17 7673839 . T G . . .",
+      "seq_region_name": "17",
+      "start": 7673839,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_acceptor_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.783-2A>C",
+          "hgvsp": null,
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7674919,
+      "input": "17 7674919 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7674919,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.612G>A",
+          "hgvsp": "ENSP00000269305.4:p.Glu204=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/G",
+      "assembly_name": "GRCh38",
+      "end": 7673596,
+      "input": "17 7673596 . T G . . .",
+      "seq_region_name": "17",
+      "start": 7673596,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.932A>C",
+          "hgvsp": "ENSP00000269305.4:p.Asn311Thr",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7676185,
+      "input": "17 7676185 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7676185,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.184G>A",
+          "hgvsp": "ENSP00000269305.4:p.Glu62Lys",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7676041,
+      "input": "17 7676041 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7676041,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.328C>T",
+          "hgvsp": "ENSP00000269305.4:p.Arg110Cys",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7675327,
+      "input": "17 7675327 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7675327,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.376-91G>A",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/G",
+      "assembly_name": "GRCh38",
+      "end": 7674232,
+      "input": "17 7674232 . C G . . .",
+      "seq_region_name": "17",
+      "start": 7674232,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.731G>C",
+          "hgvsp": "ENSP00000269305.4:p.Gly244Ala",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "GAACTGTT/A",
+      "assembly_name": "GRCh38",
+      "end": 7674248,
+      "input": "17 7674241 . GAACTGTT A . . .",
+      "seq_region_name": "17",
+      "start": 7674241,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.715_722delinsT",
+          "hgvsp": "ENSP00000269305.4:p.Asn239SerfsTer6",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/T",
+      "assembly_name": "GRCh38",
+      "end": 7674945,
+      "input": "17 7674945 . G T . . .",
+      "seq_region_name": "17",
+      "start": 7674945,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.586C>A",
+          "hgvsp": "ENSP00000269305.4:p.Arg196=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7673722,
+      "input": "17 7673722 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7673722,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.898C>T",
+          "hgvsp": "ENSP00000269305.4:p.Pro300Ser",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/-",
+      "assembly_name": "GRCh38",
+      "end": 7676265,
+      "input": "17 7676264 . CA C . . .",
+      "seq_region_name": "17",
+      "start": 7676265,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.104del",
+          "hgvsp": "ENSP00000269305.4:p.Leu35CysfsTer9",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "end": 7676341,
+      "input": "17 7676341 . T C . . .",
+      "seq_region_name": "17",
+      "start": 7676341,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.96+41A>G",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/-",
+      "assembly_name": "GRCh38",
+      "end": 7674194,
+      "input": "17 7674193 . AG A . . .",
+      "seq_region_name": "17",
+      "start": 7674194,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.769del",
+          "hgvsp": "ENSP00000269305.4:p.Leu257TrpfsTer88",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "end": 7675054,
+      "input": "17 7675054 . A G . . .",
+      "seq_region_name": "17",
+      "start": 7675054,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_region_variant",
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.558T>C",
+          "hgvsp": "ENSP00000269305.4:p.Asp186=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/-",
+      "assembly_name": "GRCh38",
+      "end": 7675149,
+      "input": "17 7675148 . GT G . . .",
+      "seq_region_name": "17",
+      "start": 7675149,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.463del",
+          "hgvsp": "ENSP00000269305.4:p.Thr155ProfsTer15",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/T",
+      "assembly_name": "GRCh38",
+      "end": 7673795,
+      "input": "17 7673795 . A T . . .",
+      "seq_region_name": "17",
+      "start": 7673795,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "stop_gained"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.825T>A",
+          "hgvsp": "ENSP00000269305.4:p.Cys275Ter",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "GG/CT",
+      "assembly_name": "GRCh38",
+      "end": 7676155,
+      "input": "17 7676154 . GG CT . . .",
+      "seq_region_name": "17",
+      "start": 7676154,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.214_215delinsAG",
+          "hgvsp": "ENSP00000269305.4:p.Pro72Ser",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "CT"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/T",
+      "assembly_name": "GRCh38",
+      "end": 7676402,
+      "input": "17 7676402 . G T . . .",
+      "seq_region_name": "17",
+      "start": 7676402,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant",
+            "splice_region_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.76C>A",
+          "hgvsp": "ENSP00000269305.4:p.Leu26Ile",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7674165,
+      "input": "17 7674165 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7674165,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.782+16C>T",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/A",
+      "assembly_name": "GRCh38",
+      "end": 7673688,
+      "input": "17 7673688 . C A . . .",
+      "seq_region_name": "17",
+      "start": 7673688,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.919+13G>T",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "CTCATAGGGCAC/-",
+      "assembly_name": "GRCh38",
+      "end": 7674879,
+      "input": "17 7674867 . GCTCATAGGGCAC G . . .",
+      "seq_region_name": "17",
+      "start": 7674868,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "inframe_deletion"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.652_663del",
+          "hgvsp": "ENSP00000269305.4:p.Val218_Glu221del",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/G",
+      "assembly_name": "GRCh38",
+      "end": 7673763,
+      "input": "17 7673763 . T G . . .",
+      "seq_region_name": "17",
+      "start": 7673763,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.857A>C",
+          "hgvsp": "ENSP00000269305.4:p.Glu286Ala",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/-",
+      "assembly_name": "GRCh38",
+      "end": 7675049,
+      "input": "17 7675048 . CT C . . .",
+      "seq_region_name": "17",
+      "start": 7675049,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_donor_region_variant",
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.559+4del",
+          "hgvsp": null,
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "end": 7673248,
+      "input": "17 7673248 . A G . . .",
+      "seq_region_name": "17",
+      "start": 7673248,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.993+287T>C",
+          "hgvsp": null,
+          "impact": "MODIFIER",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7670677,
+      "input": "17 7670677 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7670677,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.1032G>A",
+          "hgvsp": "ENSP00000269305.4:p.Leu344=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/C",
+      "assembly_name": "GRCh38",
+      "end": 7673531,
+      "input": "17 7673531 . G C . . .",
+      "seq_region_name": "17",
+      "start": 7673531,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_donor_region_variant",
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.993+4C>G",
+          "hgvsp": null,
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/A",
+      "assembly_name": "GRCh38",
+      "end": 7673743,
+      "input": "17 7673743 . C A . . .",
+      "seq_region_name": "17",
+      "start": 7673743,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.877G>T",
+          "hgvsp": "ENSP00000269305.4:p.Gly293Trp",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "ACC/-",
+      "assembly_name": "GRCh38",
+      "end": 7676047,
+      "input": "17 7676044 . AACC A . . .",
+      "seq_region_name": "17",
+      "start": 7676045,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "inframe_deletion"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.322_324del",
+          "hgvsp": "ENSP00000269305.4:p.Gly108del",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "end": 7676376,
+      "input": "17 7676376 . C T . . .",
+      "seq_region_name": "17",
+      "start": 7676376,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "splice_donor_region_variant",
+            "intron_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.96+6G>A",
+          "hgvsp": null,
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/C",
+      "assembly_name": "GRCh38",
+      "end": 7675106,
+      "input": "17 7675106 . A C . . .",
+      "seq_region_name": "17",
+      "start": 7675106,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.506T>G",
+          "hgvsp": "ENSP00000269305.4:p.Met169Arg",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/T",
+      "assembly_name": "GRCh38",
+      "end": 7675193,
+      "input": "17 7675193 . G T . . .",
+      "seq_region_name": "17",
+      "start": 7675193,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.419C>A",
+          "hgvsp": "ENSP00000269305.4:p.Thr140Asn",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "end": 7674268,
+      "input": "17 7674268 . A G . . .",
+      "seq_region_name": "17",
+      "start": 7674268,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.695T>C",
+          "hgvsp": "ENSP00000269305.4:p.Ile232Thr",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "-/CAT",
+      "assembly_name": "GRCh38",
+      "end": 7676210,
+      "input": "17 7676210 . C CCAT . . .",
+      "seq_region_name": "17",
+      "start": 7676211,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "stop_gained"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.156_158dup",
+          "hgvsp": "ENSP00000269305.4:p.Gln52_Trp53insTer",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "CAT"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/A",
+      "assembly_name": "GRCh38",
+      "end": 7674882,
+      "input": "17 7674882 . C A . . .",
+      "seq_region_name": "17",
+      "start": 7674882,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.649G>T",
+          "hgvsp": "ENSP00000269305.4:p.Val217Leu",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "AT/-",
+      "assembly_name": "GRCh38",
+      "end": 7675107,
+      "input": "17 7675105 . CAT C . . .",
+      "seq_region_name": "17",
+      "start": 7675106,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "frameshift_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.505_506del",
+          "hgvsp": "ENSP00000269305.4:p.Met169AspfsTer11",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "-"
+        }
+      ]
+    },
+    {
+      "allele_string": "C/A",
+      "assembly_name": "GRCh38",
+      "end": 7674966,
+      "input": "17 7674966 . C A . . .",
+      "seq_region_name": "17",
+      "start": 7674966,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.565G>T",
+          "hgvsp": "ENSP00000269305.4:p.Ala189Ser",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/T",
+      "assembly_name": "GRCh38",
+      "end": 7675230,
+      "input": "17 7675230 . G T . . .",
+      "seq_region_name": "17",
+      "start": 7675230,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.382C>A",
+          "hgvsp": "ENSP00000269305.4:p.Pro128Thr",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/T",
+      "assembly_name": "GRCh38",
+      "end": 7676222,
+      "input": "17 7676222 . A T . . .",
+      "seq_region_name": "17",
+      "start": 7676222,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.147T>A",
+          "hgvsp": "ENSP00000269305.4:p.Asp49Glu",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "T"
+        }
+      ]
+    },
+    {
+      "allele_string": "-/AAAAGTGTTTCTGTCATCCAAATACTCCACACGCAAATT",
+      "assembly_name": "GRCh38",
+      "end": 7674894,
+      "input": "17 7674894 . G GAAAAGTGTTTCTGTCATCCAAATACTCCACACGCAAATT . . .",
+      "seq_region_name": "17",
+      "start": 7674895,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "inframe_insertion"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.598_636dup",
+          "hgvsp": "ENSP00000269305.4:p.Asn200_Phe212dup",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "AAAAGTGTTTCTGTCATCCAAATACTCCACACGCAAATT"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/G",
+      "assembly_name": "GRCh38",
+      "end": 7673770,
+      "input": "17 7673770 . T G . . .",
+      "seq_region_name": "17",
+      "start": 7673770,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "missense_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.850A>C",
+          "hgvsp": "ENSP00000269305.4:p.Thr284Pro",
+          "impact": "MODERATE",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "G"
+        }
+      ]
+    },
+    {
+      "allele_string": "T/A",
+      "assembly_name": "GRCh38",
+      "end": 7673822,
+      "input": "17 7673822 . T A . . .",
+      "seq_region_name": "17",
+      "start": 7673822,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "synonymous_variant"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.798A>T",
+          "hgvsp": "ENSP00000269305.4:p.Gly266=",
+          "impact": "LOW",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    },
+    {
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "end": 7676059,
+      "input": "17 7676059 . G A . . .",
+      "seq_region_name": "17",
+      "start": 7676059,
+      "transcripts": [
+        {
+          "consequence_terms": [
+            "stop_gained"
+          ],
+          "gene_id": "ENSG00000141510",
+          "gene_symbol": "TP53",
+          "hgvsc": "ENST00000269305.9:c.310C>T",
+          "hgvsp": "ENSP00000269305.4:p.Gln104Ter",
+          "impact": "HIGH",
+          "mane_select": "NM_000546.6",
+          "transcript_id": "ENST00000269305",
+          "variant_allele": "A"
+        }
+      ]
+    }
+  ],
+  "releases": [
+    116
+  ]
+}

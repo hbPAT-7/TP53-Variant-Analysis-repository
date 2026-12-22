@@ -1,0 +1,49 @@
+Dimension,Category,Records,Denominator,Percent
+VariantType,SNV,2773,3942,70.345
+VariantType,Deletion,715,3942,18.138
+VariantType,Insertion,312,3942,7.9148
+VariantType,Complex,142,3942,3.6022
+ClinicalSignificance,Uncertain significance,952,3942,24.1502
+ClinicalSignificance,Likely benign,783,3942,19.863
+ClinicalSignificance,Pathogenic,747,3942,18.9498
+ClinicalSignificance,Conflicting classifications of pathogenicity,537,3942,13.6225
+ClinicalSignificance,Benign/Likely benign,273,3942,6.9254
+ClinicalSignificance,Pathogenic/Likely pathogenic,215,3942,5.4541
+ClinicalSignificance,Likely pathogenic,195,3942,4.9467
+ClinicalSignificance,Unreported,123,3942,3.1202
+ClinicalSignificance,Benign,112,3942,2.8412
+ClinicalSignificance,not provided,3,3942,0.0761
+ClinicalSignificance,"Pathogenic/Likely pathogenic/Pathogenic, low penetrance",1,3942,0.0254
+ClinicalSignificance,drug response,1,3942,0.0254
+ReviewStatus,"criteria provided, single submitter",1745,3942,44.2669
+ReviewStatus,"criteria provided, multiple submitters, no conflicts",1156,3942,29.3252
+ReviewStatus,"criteria provided, conflicting classifications",535,3942,13.5718
+ReviewStatus,reviewed by expert panel,191,3942,4.8453
+ReviewStatus,no assertion criteria provided,189,3942,4.7945
+ReviewStatus,Unreported,123,3942,3.1202
+ReviewStatus,no classification provided,3,3942,0.0761
+AnnotationStatus,Not sampled,3681,3942,93.379
+AnnotationStatus,Annotated,250,3942,6.342
+AnnotationStatus,Over length limit,11,3942,0.279
+Consequence,missense_variant,87,250,34.8
+Consequence,synonymous_variant,38,250,15.2
+Consequence,frameshift_variant,31,250,12.4
+Consequence,intron_variant,27,250,10.8
+Consequence,stop_gained,9,250,3.6
+Consequence,intron_variant&splice_donor_region_variant,8,250,3.2
+Consequence,splice_acceptor_variant,8,250,3.2
+Consequence,inframe_deletion,7,250,2.8
+Consequence,missense_variant&splice_region_variant,7,250,2.8
+Consequence,intron_variant&splice_polypyrimidine_tract_variant,5,250,2.0
+Consequence,intron_variant&splice_region_variant,4,250,1.6
+Consequence,splice_donor_variant,4,250,1.6
+Consequence,splice_region_variant&synonymous_variant,3,250,1.2
+Consequence,downstream_gene_variant,2,250,0.8
+Consequence,frameshift_variant&splice_region_variant,2,250,0.8
+Consequence,inframe_insertion,2,250,0.8
+Consequence,3_prime_UTR_variant,1,250,0.4
+Consequence,5_prime_UTR_variant,1,250,0.4
+Consequence,5_prime_UTR_variant&splice_region_variant,1,250,0.4
+Consequence,frameshift_variant&splice_region_variant&stop_gained,1,250,0.4
+Consequence,intron_variant&splice_donor_5th_base_variant,1,250,0.4
+Consequence,intron_variant&splice_polypyrimidine_tract_variant&splice_region_variant,1,250,0.4

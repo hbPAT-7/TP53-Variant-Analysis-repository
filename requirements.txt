@@ -1,0 +1,8 @@
+biopython>=1.84,<2
+cyvcf2>=0.31,<0.40
+matplotlib>=3.9,<4
+numpy>=2.0,<3
+pandas>=2.2,<3
+plotly>=6.0,<7
+requests>=2.32,<3
+streamlit>=1.45,<2

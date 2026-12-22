@@ -1,0 +1,21 @@
+name: Validate TP53 analysis
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m pytest -q
+      - name: Execute notebooks against saved public data
+        run: jupyter nbconvert --to notebook --execute --output-dir /tmp/executed notebooks/*.ipynb

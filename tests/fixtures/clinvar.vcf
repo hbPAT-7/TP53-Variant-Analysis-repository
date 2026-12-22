@@ -1,0 +1,13 @@
+##fileformat=VCFv4.1
+##reference=GRCh38
+##contig=<ID=17,length=83257441>
+##INFO=<ID=GENEINFO,Number=1,Type=String,Description="Gene">
+##INFO=<ID=RS,Number=1,Type=String,Description="dbSNP ID">
+##INFO=<ID=CLNSIG,Number=.,Type=String,Description="Germline assertion">
+##INFO=<ID=CLNREVSTAT,Number=.,Type=String,Description="Review status">
+##INFO=<ID=CLNVC,Number=1,Type=String,Description="Variant type">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+17	7674220	12356	C	T	.	.	GENEINFO=TP53:7157;RS=11540652;CLNSIG=Pathogenic;CLNREVSTAT=reviewed_by_expert_panel
+17	7674220	9001	C	A,G	.	.	GENEINFO=TP53:7157
+17	7674220	9002	C	<DEL>	.	.	GENEINFO=TP53:7157
+17	7674220	9003	C	T	.	.	GENEINFO=TP53:7157|OTHER:99

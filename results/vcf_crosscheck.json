@@ -1,0 +1,42 @@
+{
+  "discordant_ids": [],
+  "first": {
+    "format": "ClinVar variant summary",
+    "retained": 3942,
+    "sha256": "a932d685ceecb232dcdae793b47c5ad8a1395515f3ef7410645838c05cbf9f7d"
+  },
+  "mismatches": {
+    "Alternate": 0,
+    "ClinicalSignificance": 0,
+    "Position": 0,
+    "Reference": 0,
+    "ReviewStatus": 0,
+    "VariantType": 0
+  },
+  "only_first": [
+    "127803",
+    "1415968",
+    "1524222",
+    "1692472",
+    "246194",
+    "2697350",
+    "325645",
+    "325646",
+    "437015",
+    "4539572",
+    "4715116",
+    "4718843",
+    "4726315",
+    "516754",
+    "803311",
+    "803312",
+    "891589"
+  ],
+  "only_second": [],
+  "second": {
+    "format": "ClinVar VCF",
+    "retained": 3925,
+    "sha256": "559c4c4f9cd354a0c99d502634a6420e8f3f93ca16e6265ce8abc59a030baa47"
+  },
+  "shared": 3925
+}

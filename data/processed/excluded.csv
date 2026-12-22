@@ -1,0 +1,28 @@
+VariationID,SourcePosition,SourceType,Reason
+165560,7676154,single nucleotide variant,Unchanged allele
+237937,-1,Deletion,Missing allele
+254053,-1,Duplication,Missing allele
+254052,-1,Deletion,Missing allele
+417387,-1,Deletion,Missing allele
+428904,-1,Indel,Missing allele
+458511,-1,Deletion,Missing allele
+523161,-1,copy number loss,Missing allele
+528288,-1,Duplication,Missing allele
+528285,-1,Duplication,Missing allele
+528289,-1,Duplication,Missing allele
+528283,-1,Deletion,Missing allele
+583792,-1,Deletion,Missing allele
+649065,-1,Deletion,Missing allele
+665658,-1,Duplication,Missing allele
+646390,-1,Duplication,Missing allele
+659585,-1,Deletion,Missing allele
+646408,-1,Duplication,Missing allele
+652964,-1,Deletion,Missing allele
+1002444,7669614,Insertion,Ambiguous allele
+1337114,7688998,single nucleotide variant,Outside TP53 interval
+1337779,7688983,single nucleotide variant,Outside TP53 interval
+1338422,7689079,single nucleotide variant,Outside TP53 interval
+2808558,7673733,Insertion,Ambiguous allele
+4073516,7579817,single nucleotide variant,Outside TP53 interval
+4849844,-1,Deletion,Missing allele
+4886790,-1,copy number loss,Missing allele

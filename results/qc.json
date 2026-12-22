@@ -1,0 +1,120 @@
+{
+  "duplicate_allele_rows": 0,
+  "duplicate_source_ids": 0,
+  "excluded": {
+    "Ambiguous allele": 2,
+    "Missing allele": 20,
+    "Outside TP53 interval": 4,
+    "Unchanged allele": 1
+  },
+  "input_rows": 3969,
+  "locus": [
+    7661779,
+    7687546
+  ],
+  "missing": {
+    "AlternateAlleleVCF": 20,
+    "Assembly": 0,
+    "Chromosome": 0,
+    "ChromosomeAccession": 0,
+    "ClinicalSignificance": 123,
+    "GeneSymbol": 0,
+    "PositionVCF": 20,
+    "RS# (dbSNP)": 690,
+    "ReferenceAlleleVCF": 20,
+    "ReviewStatus": 123,
+    "Type": 0,
+    "VariationID": 0
+  },
+  "normalized": 0,
+  "packages": {
+    "biopython": "1.89",
+    "cyvcf2": "0.35.1",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "requests": "2.34.2"
+  },
+  "python": "3.12.16",
+  "retained": 3942,
+  "source": {
+    "downloaded": "2026-12-22",
+    "format": "ClinVar variant summary",
+    "last_modified": "Tue, 15 Dec 2026 15:32:54 GMT",
+    "ncbi_md5": "2695614285848a7e59f03cce90280fc3",
+    "projected_rows": 3969,
+    "projection_sha256": "d35b4a4bf4abca08ce0928a3fed5c8bff897d60d95085c51e24659bd48274ff3",
+    "reference_sha256": "fe5ea14d01c7ab8e6e5ca5881760fc86c987c09dfc2ccecba2f8ff4a1881b25f",
+    "reference_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_000017.11&seq_start=7570000&seq_stop=7700000&rettype=fasta&retmode=text",
+    "source": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz",
+    "source_columns": [
+      "#AlleleID",
+      "Type",
+      "Name",
+      "GeneID",
+      "GeneSymbol",
+      "HGNC_ID",
+      "ClinicalSignificance",
+      "ClinSigSimple",
+      "LastEvaluated",
+      "RS# (dbSNP)",
+      "nsv/esv (dbVar)",
+      "RCVaccession",
+      "PhenotypeIDS",
+      "PhenotypeList",
+      "Origin",
+      "OriginSimple",
+      "Assembly",
+      "ChromosomeAccession",
+      "Chromosome",
+      "Start",
+      "Stop",
+      "ReferenceAllele",
+      "AlternateAllele",
+      "Cytogenetic",
+      "ReviewStatus",
+      "NumberSubmitters",
+      "Guidelines",
+      "TestedInGTR",
+      "OtherIDs",
+      "SubmitterCategories",
+      "VariationID",
+      "PositionVCF",
+      "ReferenceAlleleVCF",
+      "AlternateAlleleVCF",
+      "SomaticClinicalImpact",
+      "SomaticClinicalImpactLastEvaluated",
+      "ReviewStatusClinicalImpact",
+      "Oncogenicity",
+      "OncogenicityLastEvaluated",
+      "ReviewStatusOncogenicity",
+      "SCVsForAggregateGermlineClassification",
+      "SCVsForAggregateSomaticClinicalImpact",
+      "SCVsForAggregateOncogenicityClassification"
+    ],
+    "source_rows": 9364263,
+    "source_sha256": "a932d685ceecb232dcdae793b47c5ad8a1395515f3ef7410645838c05cbf9f7d",
+    "tp53_by_assembly": {
+      "GRCh37": 4025,
+      "GRCh38": 3969,
+      "na": 5
+    },
+    "vep_sha256": "fdb307afef67de742b3bd3ec3361dfb3b973864a81a83c0415c857612952a3a8"
+  },
+  "unique_alleles": 3942,
+  "vep": {
+    "count": 250,
+    "date": "2026-12-22",
+    "endpoint": "https://rest.ensembl.org/vep/homo_sapiens/region?mane=1;canonical=1;hgvs=1",
+    "matched_alleles": 250,
+    "releases": [
+      116
+    ],
+    "requested_alleles": 250,
+    "status": {
+      "Annotated": 250,
+      "Not sampled": 3681,
+      "Over length limit": 11
+    }
+  }
+}
