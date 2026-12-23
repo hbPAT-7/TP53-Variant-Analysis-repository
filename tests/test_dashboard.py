@@ -7,7 +7,7 @@ import pandas as pd
 import pytest
 from streamlit.testing.v1 import AppTest
 
-from scripts.dashboard_data import read_variants
+from scripts.dashboard_data import read_variants, search_records
 from scripts.preprocessing import LOCUS
 
 ROOT = Path(__file__).parents[1]
@@ -214,6 +214,24 @@ def test_identifiers_do_not_match_parts_of_change_descriptions():
         app.text_input(key="search").set_value(value).run()
         assert not app.exception and not app.warning, value
         assert set(app.dataframe[-1].value["VariationID"]) == expected
+
+
+def test_position_search_is_explicit_and_does_not_change_id_matching():
+    frame, _ = read_variants(ROOT / VARIANTS)
+    expected = {"12356", "230253", "237954", "2023589"}
+    for value in ("chr17:7674220", "  CHR17: 7,674,220 ", "17:7674220"):
+        assert set(search_records(frame, value).VariationID) == expected
+    for value in ("chr17:76,74,220", "chr18:7674220", "chr17:767422"):
+        assert search_records(frame, value).empty
+    assert search_records(frame, "7674220").equals(frame[frame.VariationID == "7674220"])
+
+
+def test_position_search_respects_other_filters():
+    app = AppTest.from_file(str(ROOT / "dashboard.py"), default_timeout=20).run()
+    app.text_input(key="search").set_value("chr17:7,674,220").run()
+    assert not app.exception and app.metric[0].value == "4" and app.metric[1].value == "1"
+    app.multiselect(key="kind").select("Insertion").run()
+    assert app.dataframe[-1].value.VariationID.tolist() == ["2023589"]
 
 
 def test_missense_filter_includes_records_with_two_predictions():

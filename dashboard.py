@@ -149,13 +149,18 @@ with st.sidebar:
         placeholder="Any term",
     )
     query = st.text_input(
-        "Record number or change",
+        "Record, position or change",
         key="search",
-        placeholder="12356, rs11540652 or p.Asp49Asn",
-        help="Numbers match a complete ClinVar record number. An rs number matches a full reference cluster number and may return several records. Other text searches the coding and protein descriptions.",
+        placeholder="12356, rs11540652 or chr17:7674220",
+        help=(
+            "Use chr17:7,674,220 for an exact starting position. A number alone is a ClinVar ID. "
+            "An rs number may match several records. Text such as p.Asp49Asn searches "
+            "the coding and protein descriptions."
+        ),
     ).strip()
     st.caption(
-        "Numbers and rs codes match exactly. Text can match part of a change description. All tabs use these filters."
+        "Use chr17: followed by a position. Record numbers and rs codes match exactly. "
+        "All tabs use these filters."
     )
 
 matches = search_records(df, query)
@@ -238,6 +243,8 @@ with variation:
         xaxis=dict(title="Position on chromosome 17", tickformat=",d"),
         yaxis=dict(title="Records", rangemode="tozero", dtick=1),
     )
+    if len(loc) == 1:
+        plot.update_xaxes(tickmode="array", tickvals=[int(loc.Position.iloc[0])])
     st.plotly_chart(plot, config={"displaylogo": False})
     st.subheader("Variant types")
     st.caption(

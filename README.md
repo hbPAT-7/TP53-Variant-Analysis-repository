@@ -67,7 +67,16 @@ streamlit run dashboard.py -- --run-dir runs/replay
 
 For the analysis and dashboard alone, [requirements.txt](requirements.txt) is sufficient. Running `python -m scripts.pipeline` without a separate output folder rebuilds the saved tables, figures and report in place from [the saved inputs](data/snapshot/). Both options work offline after installation. The results table uses comma-separated values (CSV).
 
-The dashboard searches record numbers exactly. The ClinVar variation identifier `12356` returns one row. The reference cluster number `rs11540652` returns three rows because several variants share that number. The numeric search `12` returns no rows in this dataset. Text such as `p.Asp49Asn` searches part of a protein or coding change description using Human Genome Variation Society (HGVS) notation. All filters apply together. Selecting the missense term includes every record with that term, including seven with a second prediction.
+Try these searches in the saved run with all other filters cleared.
+
+| Search | What it matches | Records |
+| --- | --- | ---: |
+| `12356` | One exact ClinVar identifier | 1 |
+| `rs11540652` | A shared reference cluster number | 3 |
+| `chr17:7,674,220` or `17:7674220` | All changes starting at this position, including one insertion | 4 |
+| `p.Asp49Asn` | Part of a protein change description | 1 |
+
+A number alone searches ClinVar identifiers. For example, `12` returns no records. Text can match part of a protein or coding change in Human Genome Variation Society (HGVS) notation. All filters apply together. Selecting the missense term includes every record with that term, including seven with a second prediction.
 
 </details>
 

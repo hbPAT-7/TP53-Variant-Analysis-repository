@@ -1,6 +1,7 @@
 """Read saved TP53 results without changing the underlying run."""
 
 import json
+import re
 from datetime import date
 
 import pandas as pd
@@ -106,10 +107,16 @@ def read_report(path):
 
 
 def search_records(frame, query):
-    """Match complete identifiers or literal text in a change description."""
+    """Match positions with explicit chromosome prefixes, exact IDs or change text."""
+    query = query.strip()
     if not query:
         return frame
-    if query.isdecimal():
+    coordinate = re.fullmatch(
+        r"(?:chr)?17:\s*([0-9]{1,9}|[0-9]{1,3}(?:,[0-9]{3}){1,2})", query, re.I
+    )
+    if coordinate:
+        match = frame.Position.eq(int(coordinate[1].replace(",", "")))
+    elif query.isdecimal():
         match = frame.VariationID.eq(query)
     elif query.lower().startswith("rs"):
         match = frame.dbSNP.str.lower().eq(query.lower())
