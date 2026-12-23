@@ -27,6 +27,16 @@ def read_variants(path):
     if not frame.VariationID.str.fullmatch(r"[1-9][0-9]*").all():
         raise ValueError("Each record needs a positive numeric ClinVar ID in VariationID.")
 
+    # All coordinates and chart captions refer to this single reference context.
+    for column, expected in (("Assembly", "GRCh38"), ("Chromosome", "17"), ("Gene", "TP53")):
+        wrong = frame[column].ne(expected)
+        if wrong.any():
+            record = frame.loc[wrong, "VariationID"].iloc[0]
+            raise ValueError(
+                f"ClinVar ID {record} has an unexpected {column} value. "
+                f"This dashboard requires {expected} in every row of that column."
+            )
+
     # Two genuine variants can share a position or rs ID. Only collapse identical rows.
     rows = frame.drop_duplicates()
     conflicts = rows.VariationID.duplicated(keep=False)

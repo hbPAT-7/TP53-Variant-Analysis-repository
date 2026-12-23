@@ -47,6 +47,19 @@ def test_missing_identifier_never_becomes_a_clinvar_link(tmp_path, monkeypatch):
     assert not app.dataframe
 
 
+@pytest.mark.parametrize(
+    "field, wrong, expected",
+    [("Assembly", "GRCh37", "GRCh38"), ("Chromosome", "18", "17"), ("Gene", "TP53-AS1", "TP53")],
+)
+def test_mixed_reference_data_never_reaches_charts(tmp_path, monkeypatch, field, wrong, expected):
+    rows = pd.read_csv(ROOT / VARIANTS, dtype=str, keep_default_na=False, nrows=2)
+    rows.loc[1, field] = wrong
+    app = open_run(tmp_path, monkeypatch, rows)
+    assert not app.exception
+    assert all(part in app.error[0].value for part in (field, expected, rows.VariationID.iloc[1]))
+    assert not app.metric and not app.dataframe and not app.get("download_button")
+
+
 def test_mismatched_summary_is_hidden_but_csv_is_usable(tmp_path, monkeypatch):
     rows = pd.read_csv(ROOT / VARIANTS, dtype=str, keep_default_na=False, nrows=2)
     app = open_run(tmp_path, monkeypatch, rows)
