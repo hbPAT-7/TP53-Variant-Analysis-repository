@@ -234,6 +234,27 @@ def test_position_search_respects_other_filters():
     assert app.dataframe[-1].value.VariationID.tolist() == ["2023589"]
 
 
+def test_no_prediction_run_keeps_other_filters_available(tmp_path, monkeypatch):
+    rows = pd.read_csv(ROOT / VARIANTS, dtype=str, keep_default_na=False, nrows=3)
+    rows = rows.assign(Consequence="", AnnotationStatus="Not sampled")
+    app = open_run(tmp_path, monkeypatch, rows)
+    assert not app.exception and app.metric[2].value == "0"
+    assert app.checkbox(key="annotated").disabled
+    assert app.multiselect(key="effect").disabled
+    assert any("no predicted effects" in message.value for message in app.info)
+    app.text_input(key="search").set_value(rows.VariationID.iloc[1]).run()
+    assert app.metric[0].value == "1"
+
+
+def test_zero_predictions_in_a_selection_does_not_disable_run_filters():
+    app = AppTest.from_file(str(ROOT / "dashboard.py"), default_timeout=20).run()
+    app.text_input(key="search").set_value("12356").run()
+    assert not app.exception and app.metric[2].value == "0"
+    assert not app.checkbox(key="annotated").disabled
+    assert not app.multiselect(key="effect").disabled
+    assert any("Broaden your filters" in message.value for message in app.info)
+
+
 def test_missense_filter_includes_records_with_two_predictions():
     app = AppTest.from_file(
         str(Path(__file__).parents[1] / "dashboard.py"), default_timeout=20

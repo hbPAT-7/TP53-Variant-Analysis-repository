@@ -139,14 +139,20 @@ with st.sidebar:
         placeholder="All review levels",
         key="review",
     )
-    predicted = st.checkbox("Only records with predictions", key="annotated")
     terms = sorted({v for entry in df.Consequence for v in entry.split("&") if v})
+    if not terms:
+        # A previous version of this run may have had predictions.
+        st.session_state.pop("annotated", None)
+        st.session_state.pop("effect", None)
+        st.caption("This run has no predictions. The other filters are still available.")
+    predicted = st.checkbox("Only records with predictions", key="annotated", disabled=not terms)
     effects = st.multiselect(
         "Predicted effect",
         terms,
         format_func=lambda s: s.replace("_variant", "").replace("_", " "),
         key="effect",
-        placeholder="Any term",
+        placeholder="Any term" if terms else "No predictions",
+        disabled=not terms,
     )
     query = st.text_input(
         "Record, position or change",
@@ -272,7 +278,10 @@ with prediction:
         "Missense means a building block of the protein may change. A plus sign joins predictions "
         "for the same record. A blank field means we have no prediction."
     )
-    histogram(filtered, "Consequence", RUST, "predictions")
+    if terms:
+        histogram(filtered, "Consequence", RUST, "predictions")
+    else:
+        st.info("This run has no predicted effects. The table below shows the annotation status.")
     st.write("Annotation coverage")
     st.dataframe(
         counts(filtered, "AnnotationStatus").rename("Records").reset_index(), hide_index=True
