@@ -66,11 +66,37 @@ if not csv.exists():
     st.error("No results here. Run python -m scripts.pipeline first.")
     st.stop()
 df = pd.read_csv(csv, dtype=str, keep_default_na=False)
+# Only identical rows are safe to collapse. Distinct variants can share a position or rs ID.
+duplicates = df.duplicated()
+if duplicates.any():
+    count = int(duplicates.sum())
+    st.warning(f"Ignored {count:,} exact duplicate {'row' if count == 1 else 'rows'} in the CSV.")
+    df = df.loc[~duplicates]
+conflicts = df.VariationID.duplicated(keep=False)
+if conflicts.any():
+    example = df.loc[conflicts, "VariationID"].iloc[0]
+    st.error(
+        f"Conflicting rows share ClinVar ID {example}. "
+        "Check the CSV or rebuild the run before comparing records."
+    )
+    st.stop()
 df["Position"] = df.Position.astype(int)
 qc = json.loads((ROOT / "results/qc.json").read_text())
-date = qc["source"]["downloaded"]
-if date == "unknown":
-    date = qc["source"]["processed"]
+# Compare before applying user filters. A partial CSV can still be explored on its own.
+totals_match = qc.get("retained") == len(df)
+source = "ClinVar  •  Chromosome 17  •  Human reference genome version 38"
+if totals_match:
+    date = qc["source"]["downloaded"]
+    if date == "unknown":
+        date = qc["source"]["processed"]
+    source += f"  •  {date}"
+else:
+    total = len(df)
+    st.warning(
+        f"The CSV has {total:,} unique {'record' if total == 1 else 'records'}. "
+        "This differs from the saved quality summary. "
+        "Showing CSV results only. Use files from the same run to restore the summary and PDF."
+    )
 with st.sidebar:
     st.header("Filter records")
     st.button("Reset all filters", on_click=clear_filters)
@@ -149,7 +175,7 @@ st.write(
     "These records show changes in its deoxyribonucleic acid (DNA) sequence. "
     "Each record describes a variant. Many people can share the same variant."
 )
-st.caption(f"ClinVar  •  Chromosome 17  •  Human reference genome version 38  •  {date}")
+st.caption(source)
 if filtered.empty:
     st.warning("No records match these filters. Clear a filter or reset the selection.")
     st.stop()
@@ -254,20 +280,22 @@ with records:
         column_order=["ClinVar", *filtered.columns],
         column_config={"ClinVar": st.column_config.LinkColumn(display_text="Open")},
     )
-with st.expander("Optional technical details and full report"):
-    st.write(
-        f"Python kept {qc['retained']:,} of {qc['input_rows']:,} records before filtering. "
-        "The source details include the Variant Effect Predictor (VEP) settings."
-    )
-    st.json(
-        {"Exclusions": qc["excluded"], "VEP": qc["vep"], "Source": qc["source"]}, expanded=False
-    )
-    st.download_button(
-        "Download the full report",
-        (ROOT / "report/final_report.pdf").read_bytes(),
-        "final_report.pdf",
-        "application/pdf",
-    )
+if totals_match:
+    with st.expander("Optional technical details and full report"):
+        st.write(
+            f"Python kept {qc['retained']:,} of {qc['input_rows']:,} records before filtering. "
+            "The source details include the Variant Effect Predictor (VEP) settings."
+        )
+        st.json(
+            {"Exclusions": qc["excluded"], "VEP": qc["vep"], "Source": qc["source"]},
+            expanded=False,
+        )
+        st.download_button(
+            "Download the full report",
+            (ROOT / "report/final_report.pdf").read_bytes(),
+            "final_report.pdf",
+            "application/pdf",
+        )
 st.caption(
     "Research and education only. Record counts do not measure population frequency. "
     "Predictions cannot establish individual disease risk."

@@ -1,6 +1,60 @@
+import shutil
+import sys
 from pathlib import Path
 
+import pandas as pd
 from streamlit.testing.v1 import AppTest
+
+
+ROOT = Path(__file__).parents[1]
+VARIANTS = Path("data/processed/tp53_variants.csv")
+
+
+def open_run(tmp_path, monkeypatch, rows):
+    for name in ("results/qc.json", "report/final_report.pdf"):
+        destination = tmp_path / name
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(ROOT / name, destination)
+    (tmp_path / VARIANTS).parent.mkdir(parents=True)
+    rows.to_csv(tmp_path / VARIANTS, index=False)
+    monkeypatch.setattr(sys, "argv", ["dashboard.py", "--run-dir", str(tmp_path)])
+    return AppTest.from_file(str(ROOT / "dashboard.py"), default_timeout=20).run()
+
+
+def test_mismatched_summary_is_hidden_but_csv_is_usable(tmp_path, monkeypatch):
+    rows = pd.read_csv(ROOT / VARIANTS, dtype=str, keep_default_na=False, nrows=2)
+    app = open_run(tmp_path, monkeypatch, rows)
+    assert not app.exception
+    assert app.metric[0].value == "2"
+    assert "2 unique records" in app.warning[0].value
+    assert not app.json
+    assert len(app.get("download_button")) == 1
+    assert len(app.dataframe[-1].value) == 2
+    app.checkbox(key="annotated").check().run()
+    assert app.metric[0].value == "1"
+    assert "2 unique records" in app.warning[0].value
+
+
+def test_exact_duplicate_is_counted_once_before_filtering(tmp_path, monkeypatch):
+    rows = pd.read_csv(ROOT / VARIANTS, dtype=str, keep_default_na=False)
+    app = open_run(tmp_path, monkeypatch, pd.concat([rows, rows.iloc[[0]]]))
+    assert not app.exception
+    assert "duplicate" in app.warning[0].value
+    assert app.metric[0].value == "3,942"
+    assert app.metric[2].value == "250"
+    assert app.dataframe[-1].value.VariationID.is_unique
+    assert len(app.get("download_button")) == 2
+    app.text_input(key="search").set_value(rows.VariationID.iloc[0]).run()
+    assert app.metric[0].value == "1"
+
+
+def test_conflicting_duplicate_cannot_be_silently_selected(tmp_path, monkeypatch):
+    rows = pd.read_csv(ROOT / VARIANTS, dtype=str, keep_default_na=False, nrows=2)
+    rows.loc[1, "VariationID"] = rows.VariationID.iloc[0]
+    app = open_run(tmp_path, monkeypatch, rows)
+    assert not app.exception
+    assert rows.VariationID.iloc[0] in app.error[0].value
+    assert not app.metric and not app.get("download_button")
 
 
 def test_filters_and_reset():
