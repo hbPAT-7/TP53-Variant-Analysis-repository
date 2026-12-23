@@ -6,6 +6,8 @@ import pandas as pd
 import pytest
 from streamlit.testing.v1 import AppTest
 
+from scripts.dashboard_data import read_variants
+from scripts.preprocessing import LOCUS
 
 ROOT = Path(__file__).parents[1]
 VARIANTS = Path("data/processed/tp53_variants.csv")
@@ -58,6 +60,25 @@ def test_mixed_reference_data_never_reaches_charts(tmp_path, monkeypatch, field,
     assert not app.exception
     assert all(part in app.error[0].value for part in (field, expected, rows.VariationID.iloc[1]))
     assert not app.metric and not app.dataframe and not app.get("download_button")
+
+
+@pytest.mark.parametrize("value", ["", "?", "7674220.5", "0", str(LOCUS[0] - 1), str(LOCUS[1] + 1)])
+def test_invalid_position_identifies_the_record(tmp_path, monkeypatch, value):
+    rows = pd.read_csv(ROOT / VARIANTS, dtype=str, keep_default_na=False, nrows=2)
+    rows.loc[1, "Position"] = value
+    app = open_run(tmp_path, monkeypatch, rows)
+    assert not app.exception
+    assert "Position" in app.error[0].value and rows.VariationID.iloc[1] in app.error[0].value
+    assert not app.slider and not app.metric
+
+
+def test_dashboard_accepts_both_ends_of_the_pipeline_interval(tmp_path):
+    rows = pd.read_csv(ROOT / VARIANTS, dtype=str, keep_default_na=False, nrows=2)
+    path = tmp_path / "edges.csv"
+    rows.assign(Position=LOCUS).to_csv(path, index=False)
+    frame, ignored = read_variants(path)
+    assert frame.Position.tolist() == list(LOCUS)
+    assert ignored == 0
 
 
 def test_mismatched_summary_is_hidden_but_csv_is_usable(tmp_path, monkeypatch):

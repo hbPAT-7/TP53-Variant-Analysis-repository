@@ -2,6 +2,8 @@
 
 import pandas as pd
 
+from .preprocessing import LOCUS
+
 
 REQUIRED_COLUMNS = {
     "VariationID", "Gene", "Assembly", "Chromosome", "Position",
@@ -43,4 +45,14 @@ def read_variants(path):
     if conflicts.any():
         example = rows.loc[conflicts, "VariationID"].iloc[0]
         raise ValueError(f"Conflicting rows share ClinVar ID {example}.")
-    return rows, len(frame) - len(rows)
+    # Parse only integer coordinates. A fractional or blank field is never a position.
+    raw = rows.Position
+    numeric = pd.to_numeric(raw.where(raw.str.fullmatch(r"[0-9]+")), errors="coerce")
+    invalid = ~numeric.between(*LOCUS)
+    if invalid.any():
+        record = rows.loc[invalid, "VariationID"].iloc[0]
+        raise ValueError(
+            f"Check Position for ClinVar ID {record}. "
+            f"Enter a whole number from {LOCUS[0]:,} through {LOCUS[1]:,}."
+        )
+    return rows.assign(Position=numeric.astype(int)), len(frame) - len(rows)

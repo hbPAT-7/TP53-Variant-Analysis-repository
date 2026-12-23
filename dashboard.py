@@ -72,7 +72,6 @@ except ValueError as error:
     st.stop()
 if count:
     st.warning(f"Ignored {count:,} exact duplicate {'row' if count == 1 else 'rows'} in the CSV.")
-df["Position"] = df.Position.astype(int)
 qc = json.loads((ROOT / "results/qc.json").read_text())
 # Compare before applying user filters. A partial CSV can still be explored on its own.
 totals_match = qc.get("retained") == len(df)
