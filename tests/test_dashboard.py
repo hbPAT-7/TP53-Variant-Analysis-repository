@@ -106,6 +106,17 @@ def test_local_runs_use_processing_date(tmp_path, monkeypatch):
     assert any("2026-12-20" in caption.value for caption in app.caption)
 
 
+@pytest.mark.parametrize("report", [None, b"", b"%PDF-1.4\npartial"])
+def test_missing_or_incomplete_pdf_keeps_quality_and_csv(tmp_path, monkeypatch, report):
+    rows = pd.read_csv(ROOT / VARIANTS, dtype=str, keep_default_na=False)
+    app = open_run(tmp_path, monkeypatch, rows, artifacts={"report/final_report.pdf": report})
+    assert not app.exception and app.json
+    assert "final_report.pdf" in app.info[0].value
+    assert app.metric[0].value == "3,942"
+    buttons = app.get("download_button")
+    assert len(buttons) == 1 and "CSV" in buttons[0].label
+
+
 def test_mismatched_summary_is_hidden_but_csv_is_usable(tmp_path, monkeypatch):
     rows = pd.read_csv(ROOT / VARIANTS, dtype=str, keep_default_na=False, nrows=2)
     app = open_run(tmp_path, monkeypatch, rows)

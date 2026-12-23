@@ -6,7 +6,7 @@ from pathlib import Path
 import plotly.graph_objects as go
 import streamlit as st
 
-from scripts.dashboard_data import read_quality, read_variants
+from scripts.dashboard_data import read_quality, read_report, read_variants
 from scripts.labels import label
 from scripts.statistics import counts, positions
 
@@ -274,12 +274,16 @@ if qc is not None:
             {"Exclusions": qc["excluded"], "VEP": qc["vep"], "Source": qc["source"]},
             expanded=False,
         )
-        st.download_button(
-            "Download the full report",
-            (ROOT / "report/final_report.pdf").read_bytes(),
-            "final_report.pdf",
-            "application/pdf",
-        )
+        report = read_report(ROOT / "report/final_report.pdf")
+        if report is None:
+            st.info("The PDF is unavailable. Restore final_report.pdf from this run or rebuild it.")
+        else:
+            st.download_button(
+                "Download the full report",
+                report,
+                "final_report.pdf",
+                "application/pdf",
+            )
 st.caption(
     "Research and education only. Record counts do not measure population frequency. "
     "Predictions cannot establish individual disease risk."

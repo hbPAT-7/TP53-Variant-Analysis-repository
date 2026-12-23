@@ -92,3 +92,14 @@ def read_quality(path, total):
         return qc, date.fromisoformat(stamp)
     except (TypeError, ValueError):
         raise ValueError("Check the source date in the quality summary (qc.json).") from None
+
+
+def read_report(path):
+    """Skip missing files and unfinished PDF writes without interrupting exploration."""
+    try:
+        data = path.read_bytes()
+    except OSError:
+        return None
+    if not data.startswith(b"%PDF-") or not data.rstrip().endswith(b"%%EOF"):
+        return None
+    return data
