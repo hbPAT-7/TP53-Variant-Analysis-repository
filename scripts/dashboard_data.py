@@ -103,3 +103,18 @@ def read_report(path):
     if not data.startswith(b"%PDF-") or not data.rstrip().endswith(b"%%EOF"):
         return None
     return data
+
+
+def search_records(frame, query):
+    """Match complete identifiers or literal text in a change description."""
+    if not query:
+        return frame
+    if query.isdecimal():
+        match = frame.VariationID.eq(query)
+    elif query.lower().startswith("rs"):
+        match = frame.dbSNP.str.lower().eq(query.lower())
+    else:
+        match = frame.HGVSc.str.contains(query, regex=False, case=False) | (
+            frame.HGVSp.str.contains(query, regex=False, case=False)
+        )
+    return frame.loc[match]

@@ -165,7 +165,7 @@ def test_filters_and_reset():
     assert app.metric[0].value == "36"
     app.text_input(key="search").set_value("12356").run()
     assert app.warning and not app.exception
-    app.button[0].click().run()
+    app.button(key="reset_all").click().run()
     assert app.metric[0].value == "3,942"
     app.slider(key="interval").set_range(7674220, 7674221).run()
     assert int(app.metric[1].value) <= 2
@@ -174,6 +174,28 @@ def test_filters_and_reset():
     app.text_input(key="search").set_value("12356").run()
     assert app.metric[0].value == "1"
     assert not app.exception
+
+
+def test_empty_search_keeps_full_report_and_can_clear_only_the_query():
+    app = AppTest.from_file(str(ROOT / "dashboard.py"), default_timeout=20).run()
+    app.multiselect(key="kind").select("Deletion").run()
+    app.text_input(key="search").set_value("12").run()
+    assert not app.exception and "No record in this run" in app.warning[0].value
+    buttons = app.get("download_button")
+    assert len(buttons) == 1 and "full report" in buttons[0].label
+    assert app.json and not app.dataframe
+    app.button(key="clear_search").click().run()
+    assert app.metric[0].value == "715"
+
+
+def test_hidden_match_can_be_recovered_without_retyping_the_id():
+    app = AppTest.from_file(str(ROOT / "dashboard.py"), default_timeout=20).run()
+    app.checkbox(key="annotated").check().run()
+    app.text_input(key="search").set_value("12356").run()
+    assert "1 matching record" in app.warning[0].value
+    app.button(key="keep_search").click().run()
+    assert not app.exception and app.text_input(key="search").value == "12356"
+    assert app.dataframe[-1].value.VariationID.tolist() == ["12356"]
 
 
 def test_identifiers_do_not_match_parts_of_change_descriptions():

@@ -6,7 +6,7 @@ from pathlib import Path
 import plotly.graph_objects as go
 import streamlit as st
 
-from scripts.dashboard_data import read_quality, read_report, read_variants
+from scripts.dashboard_data import read_quality, read_report, read_variants, search_records
 from scripts.labels import label
 from scripts.statistics import counts, positions
 
@@ -55,9 +55,40 @@ def histogram(frame, column, color, key):
     st.plotly_chart(fig, key=key, config={"displayModeBar": False})
 
 
-def clear_filters():
-    for key in ["kind", "interval", "class", "review", "annotated", "search", "effect"]:
+def show_run_details(qc):
+    """The report covers the whole run, independent of the current selection."""
+    if qc is None:
+        return
+    with st.expander("Optional technical details and full report"):
+        st.write(
+            f"Python kept {qc['retained']:,} of {qc['input_rows']:,} records before filtering. "
+            "The source details include the Variant Effect Predictor (VEP) settings."
+        )
+        st.json(
+            {"Exclusions": qc["excluded"], "VEP": qc["vep"], "Source": qc["source"]},
+            expanded=False,
+        )
+        report = read_report(ROOT / "report/final_report.pdf")
+        if report is None:
+            st.info("The PDF is unavailable. Restore final_report.pdf from this run or rebuild it.")
+        else:
+            st.download_button(
+                "Download the full report",
+                report,
+                "final_report.pdf",
+                "application/pdf",
+            )
+
+
+def clear_filters(keep_search=False):
+    for key in ["kind", "interval", "class", "review", "annotated", "effect"]:
         st.session_state.pop(key, None)
+    if not keep_search:
+        clear_search()
+
+
+def clear_search():
+    st.session_state.pop("search", None)
 
 
 csv = ROOT / "data" / "processed" / "tp53_variants.csv"
@@ -83,7 +114,7 @@ except ValueError as error:
     )
 with st.sidebar:
     st.header("Filter records")
-    st.button("Reset all filters", on_click=clear_filters)
+    st.button("Reset all filters", key="reset_all", on_click=clear_filters)
     types = st.multiselect(
         "Variant type",
         sorted(df.VariantType.unique()),
@@ -127,7 +158,8 @@ with st.sidebar:
         "Numbers and rs codes match exactly. Text can match part of a change description. All tabs use these filters."
     )
 
-filtered = df.loc[df.Position.between(start, end)]
+matches = search_records(df, query)
+filtered = matches.loc[matches.Position.between(start, end)]
 for col, choices in (
     ("VariantType", types),
     ("ClinicalSignificance", clinical),
@@ -141,17 +173,6 @@ if effects:
     filtered = filtered.loc[
         filtered.Consequence.map(lambda s: bool(set(s.split("&")) & set(effects)))
     ]
-if query:
-    # Identifiers and change descriptions have different matching rules.
-    if query.isdecimal():
-        match = filtered.VariationID.eq(query)
-    elif query.lower().startswith("rs"):
-        match = filtered.dbSNP.str.lower().eq(query.lower())
-    else:
-        match = filtered.HGVSc.str.contains(query, regex=False, case=False) | (
-            filtered.HGVSp.str.contains(query, regex=False, case=False)
-        )
-    filtered = filtered[match]
 
 st.title(TITLE)
 st.write(
@@ -161,7 +182,24 @@ st.write(
 )
 st.caption(source)
 if filtered.empty:
-    st.warning("No records match these filters. Clear a filter or reset the selection.")
+    if query and matches.empty:
+        st.warning("No record in this run matches your search. Check the ID or change description.")
+        st.button("Clear search", key="clear_search", on_click=clear_search)
+    elif query:
+        st.warning(
+            f"Your search found {len(matches):,} matching "
+            f"{'record' if len(matches) == 1 else 'records'}, but the filters exclude all matches."
+        )
+        st.button(
+            "Keep search and clear other filters",
+            key="keep_search",
+            on_click=clear_filters,
+            args=(True,),
+        )
+    else:
+        st.warning("No records match this combination of filters.")
+        st.button("Show all records", key="show_all", on_click=clear_filters)
+    show_run_details(qc)
     st.stop()
 columns = st.columns(4)
 metrics = [
@@ -264,26 +302,7 @@ with records:
         column_order=["ClinVar", *filtered.columns],
         column_config={"ClinVar": st.column_config.LinkColumn(display_text="Open")},
     )
-if qc is not None:
-    with st.expander("Optional technical details and full report"):
-        st.write(
-            f"Python kept {qc['retained']:,} of {qc['input_rows']:,} records before filtering. "
-            "The source details include the Variant Effect Predictor (VEP) settings."
-        )
-        st.json(
-            {"Exclusions": qc["excluded"], "VEP": qc["vep"], "Source": qc["source"]},
-            expanded=False,
-        )
-        report = read_report(ROOT / "report/final_report.pdf")
-        if report is None:
-            st.info("The PDF is unavailable. Restore final_report.pdf from this run or rebuild it.")
-        else:
-            st.download_button(
-                "Download the full report",
-                report,
-                "final_report.pdf",
-                "application/pdf",
-            )
+show_run_details(qc)
 st.caption(
     "Research and education only. Record counts do not measure population frequency. "
     "Predictions cannot establish individual disease risk."
