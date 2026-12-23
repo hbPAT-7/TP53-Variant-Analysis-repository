@@ -1,5 +1,8 @@
 """Read saved TP53 results without changing the underlying run."""
 
+import json
+from datetime import date
+
 import pandas as pd
 
 from .preprocessing import LOCUS
@@ -56,3 +59,36 @@ def read_variants(path):
             f"Enter a whole number from {LOCUS[0]:,} through {LOCUS[1]:,}."
         )
     return rows.assign(Position=numeric.astype(int)), len(frame) - len(rows)
+
+
+def read_quality(path, total):
+    """Check the saved summary against the unfiltered set of unique records."""
+    try:
+        qc = json.loads(path.read_text(encoding="utf-8"))
+    except OSError:
+        raise ValueError("The quality summary (qc.json) is missing or unreadable.") from None
+    except ValueError:
+        raise ValueError("The quality summary (qc.json) contains invalid JSON.") from None
+
+    if (
+        not isinstance(qc, dict)
+        or type(qc.get("retained")) is not int
+        or type(qc.get("input_rows")) is not int
+        or not 0 <= qc["retained"] <= qc["input_rows"]
+        or not all(isinstance(qc.get(key), dict) for key in ("source", "excluded", "vep"))
+    ):
+        raise ValueError("The quality summary (qc.json) is incomplete or inconsistent.")
+    if qc["retained"] != total:
+        raise ValueError(
+            f"The CSV has {total:,} unique {'record' if total == 1 else 'records'}. "
+            "This differs from the saved quality summary."
+        )
+
+    source = qc["source"]
+    stamp = source.get("downloaded")
+    if stamp == "unknown":
+        stamp = source.get("processed")
+    try:
+        return qc, date.fromisoformat(stamp)
+    except (TypeError, ValueError):
+        raise ValueError("Check the source date in the quality summary (qc.json).") from None

@@ -1,3 +1,4 @@
+import json
 import shutil
 import sys
 from pathlib import Path
@@ -13,11 +14,15 @@ ROOT = Path(__file__).parents[1]
 VARIANTS = Path("data/processed/tp53_variants.csv")
 
 
-def open_run(tmp_path, monkeypatch, rows):
+def open_run(tmp_path, monkeypatch, rows, *, artifacts=None):
     for name in ("results/qc.json", "report/final_report.pdf"):
         destination = tmp_path / name
         destination.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(ROOT / name, destination)
+        if artifacts is not None and name in artifacts:
+            if artifacts[name] is not None:
+                destination.write_bytes(artifacts[name])
+        else:
+            shutil.copyfile(ROOT / name, destination)
     (tmp_path / VARIANTS).parent.mkdir(parents=True)
     if isinstance(rows, str):
         (tmp_path / VARIANTS).write_text(rows, encoding="utf-8")
@@ -79,6 +84,26 @@ def test_dashboard_accepts_both_ends_of_the_pipeline_interval(tmp_path):
     frame, ignored = read_variants(path)
     assert frame.Position.tolist() == list(LOCUS)
     assert ignored == 0
+
+
+@pytest.mark.parametrize("content", [None, b"{", b"[]", b'{"retained": 2}', b"\xff"])
+def test_unavailable_quality_summary_keeps_csv_usable(tmp_path, monkeypatch, content):
+    rows = pd.read_csv(ROOT / VARIANTS, dtype=str, keep_default_na=False, nrows=2)
+    app = open_run(tmp_path, monkeypatch, rows, artifacts={"results/qc.json": content})
+    assert not app.exception and "qc.json" in app.warning[0].value
+    assert app.metric[0].value == "2"
+    assert not app.json and len(app.get("download_button")) == 1
+    app.checkbox(key="annotated").check().run()
+    assert app.metric[0].value == "1"
+
+
+def test_local_runs_use_processing_date(tmp_path, monkeypatch):
+    rows = pd.read_csv(ROOT / VARIANTS, dtype=str, keep_default_na=False)
+    qc = json.loads((ROOT / "results/qc.json").read_text())
+    qc["source"] = {"downloaded": "unknown", "processed": "2026-12-20"}
+    app = open_run(tmp_path, monkeypatch, rows, artifacts={"results/qc.json": json.dumps(qc).encode()})
+    assert not app.exception and not app.warning
+    assert any("2026-12-20" in caption.value for caption in app.caption)
 
 
 def test_mismatched_summary_is_hidden_but_csv_is_usable(tmp_path, monkeypatch):

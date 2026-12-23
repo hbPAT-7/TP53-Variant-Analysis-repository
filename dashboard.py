@@ -1,13 +1,12 @@
 """A local Streamlit explorer for the bundled results or a new pipeline run."""
 
 import argparse
-import json
 from pathlib import Path
 
 import plotly.graph_objects as go
 import streamlit as st
 
-from scripts.dashboard_data import read_variants
+from scripts.dashboard_data import read_quality, read_variants
 from scripts.labels import label
 from scripts.statistics import counts, positions
 
@@ -72,21 +71,15 @@ except ValueError as error:
     st.stop()
 if count:
     st.warning(f"Ignored {count:,} exact duplicate {'row' if count == 1 else 'rows'} in the CSV.")
-qc = json.loads((ROOT / "results/qc.json").read_text())
-# Compare before applying user filters. A partial CSV can still be explored on its own.
-totals_match = qc.get("retained") == len(df)
 source = "ClinVar  •  Chromosome 17  •  Human reference genome version 38"
-if totals_match:
-    date = qc["source"]["downloaded"]
-    if date == "unknown":
-        date = qc["source"]["processed"]
+try:
+    qc, date = read_quality(ROOT / "results/qc.json", len(df))
     source += f"  •  {date}"
-else:
-    total = len(df)
+except ValueError as error:
+    qc = None
     st.warning(
-        f"The CSV has {total:,} unique {'record' if total == 1 else 'records'}. "
-        "This differs from the saved quality summary. "
-        "Showing CSV results only. Use files from the same run to restore the summary and PDF."
+        f"{error} Showing CSV results only. "
+        "Use files from the same run to restore the summary and PDF."
     )
 with st.sidebar:
     st.header("Filter records")
@@ -271,7 +264,7 @@ with records:
         column_order=["ClinVar", *filtered.columns],
         column_config={"ClinVar": st.column_config.LinkColumn(display_text="Open")},
     )
-if totals_match:
+if qc is not None:
     with st.expander("Optional technical details and full report"):
         st.write(
             f"Python kept {qc['retained']:,} of {qc['input_rows']:,} records before filtering. "
