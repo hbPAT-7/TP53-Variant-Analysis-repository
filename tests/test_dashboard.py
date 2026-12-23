@@ -167,6 +167,9 @@ def test_filters_and_reset():
     assert app.warning and not app.exception
     app.button(key="reset_all").click().run()
     assert app.metric[0].value == "3,942"
+    assert app.multiselect(key="kind").value == []
+    assert not app.checkbox(key="annotated").value
+    assert app.text_input(key="search").value == ""
     app.slider(key="interval").set_range(7674220, 7674221).run()
     assert int(app.metric[1].value) <= 2
     app.text_input(key="search").set_value("rs11540652").run()
@@ -185,6 +188,7 @@ def test_empty_search_keeps_full_report_and_can_clear_only_the_query():
     assert len(buttons) == 1 and "full report" in buttons[0].label
     assert app.json and not app.dataframe
     app.button(key="clear_search").click().run()
+    assert app.text_input(key="search").value == ""
     assert app.metric[0].value == "715"
 
 
@@ -195,7 +199,19 @@ def test_hidden_match_can_be_recovered_without_retyping_the_id():
     assert "1 matching record" in app.warning[0].value
     app.button(key="keep_search").click().run()
     assert not app.exception and app.text_input(key="search").value == "12356"
+    assert not app.checkbox(key="annotated").value
     assert app.dataframe[-1].value.VariationID.tolist() == ["12356"]
+
+
+def test_reset_restores_full_interval_across_subsequent_searches():
+    app = AppTest.from_file(str(ROOT / "dashboard.py"), default_timeout=20).run()
+    bounds = app.slider(key="interval").value
+    app.slider(key="interval").set_range(7674220, 7674221).run()
+    app.button(key="reset_all").click().run()
+    assert app.slider(key="interval").value == bounds
+    app.text_input(key="search").set_value("p.Asp49Asn").run()
+    assert not app.exception and not app.warning
+    assert app.dataframe[-1].value.VariationID.tolist() == ["186363"]
 
 
 def test_identifiers_do_not_match_parts_of_change_descriptions():

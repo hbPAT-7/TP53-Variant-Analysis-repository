@@ -80,15 +80,19 @@ def show_run_details(qc):
             )
 
 
-def clear_filters(keep_search=False):
-    for key in ["kind", "interval", "class", "review", "annotated", "effect"]:
-        st.session_state.pop(key, None)
+def clear_filters(bounds, keep_search=False):
+    # Explicit values also reset the browser widgets. Popping keys can leave stale inputs.
+    for key in ("kind", "class", "review", "effect"):
+        st.session_state[key] = []
+    st.session_state["annotated"] = False
+    if bounds[0] != bounds[1]:
+        st.session_state["interval"] = bounds
     if not keep_search:
         clear_search()
 
 
 def clear_search():
-    st.session_state.pop("search", None)
+    st.session_state["search"] = ""
 
 
 csv = ROOT / "data" / "processed" / "tp53_variants.csv"
@@ -112,9 +116,10 @@ except ValueError as error:
         f"{error} Showing CSV results only. "
         "Use files from the same run to restore the summary and PDF."
     )
+bounds = int(df.Position.min()), int(df.Position.max())
 with st.sidebar:
     st.header("Filter records")
-    st.button("Reset all filters", key="reset_all", on_click=clear_filters)
+    st.button("Reset all filters", key="reset_all", on_click=clear_filters, args=(bounds,))
     types = st.multiselect(
         "Variant type",
         sorted(df.VariantType.unique()),
@@ -122,7 +127,7 @@ with st.sidebar:
         key="kind",
         placeholder="All types",
     )
-    start, end = int(df.Position.min()), int(df.Position.max())
+    start, end = bounds
     if start != end:
         start, end = st.slider(
             "Position on chromosome 17", start, end, (start, end), key="interval"
@@ -205,11 +210,11 @@ if filtered.empty:
             "Keep search and clear other filters",
             key="keep_search",
             on_click=clear_filters,
-            args=(True,),
+            args=(bounds, True),
         )
     else:
         st.warning("No records match this combination of filters.")
-        st.button("Show all records", key="show_all", on_click=clear_filters)
+        st.button("Show all records", key="show_all", on_click=clear_filters, args=(bounds,))
     show_run_details(qc)
     st.stop()
 columns = st.columns(4)
