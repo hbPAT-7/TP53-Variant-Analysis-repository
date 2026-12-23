@@ -3,6 +3,7 @@ import sys
 from pathlib import Path
 
 import pandas as pd
+import pytest
 from streamlit.testing.v1 import AppTest
 
 
@@ -16,9 +17,34 @@ def open_run(tmp_path, monkeypatch, rows):
         destination.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(ROOT / name, destination)
     (tmp_path / VARIANTS).parent.mkdir(parents=True)
-    rows.to_csv(tmp_path / VARIANTS, index=False)
+    if isinstance(rows, str):
+        (tmp_path / VARIANTS).write_text(rows, encoding="utf-8")
+    else:
+        rows.to_csv(tmp_path / VARIANTS, index=False)
     monkeypatch.setattr(sys, "argv", ["dashboard.py", "--run-dir", str(tmp_path)])
     return AppTest.from_file(str(ROOT / "dashboard.py"), default_timeout=20).run()
+
+
+@pytest.mark.parametrize(
+    "contents, message",
+    [
+        ("", "empty"),
+        ((ROOT / VARIANTS).read_text().splitlines()[0], "no records"),
+        ('VariationID,Position\n1,"unfinished', "Could not read"),
+        ("VariationID,Position\n1,7674220", "VariantType"),
+    ],
+)
+def test_unusable_csv_explains_problem_before_filters(tmp_path, monkeypatch, contents, message):
+    app = open_run(tmp_path, monkeypatch, contents)
+    assert not app.exception and message in app.error[0].value
+    assert not app.metric and not app.multiselect and not app.get("download_button")
+
+
+def test_missing_identifier_never_becomes_a_clinvar_link(tmp_path, monkeypatch):
+    rows = pd.read_csv(ROOT / VARIANTS, dtype=str, keep_default_na=False, nrows=1)
+    app = open_run(tmp_path, monkeypatch, rows.assign(VariationID=""))
+    assert not app.exception and "VariationID" in app.error[0].value
+    assert not app.dataframe
 
 
 def test_mismatched_summary_is_hidden_but_csv_is_usable(tmp_path, monkeypatch):

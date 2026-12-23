@@ -4,10 +4,10 @@ import argparse
 import json
 from pathlib import Path
 
-import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
+from scripts.dashboard_data import read_variants
 from scripts.labels import label
 from scripts.statistics import counts, positions
 
@@ -65,21 +65,13 @@ csv = ROOT / "data" / "processed" / "tp53_variants.csv"
 if not csv.exists():
     st.error("No results here. Run python -m scripts.pipeline first.")
     st.stop()
-df = pd.read_csv(csv, dtype=str, keep_default_na=False)
-# Only identical rows are safe to collapse. Distinct variants can share a position or rs ID.
-duplicates = df.duplicated()
-if duplicates.any():
-    count = int(duplicates.sum())
-    st.warning(f"Ignored {count:,} exact duplicate {'row' if count == 1 else 'rows'} in the CSV.")
-    df = df.loc[~duplicates]
-conflicts = df.VariationID.duplicated(keep=False)
-if conflicts.any():
-    example = df.loc[conflicts, "VariationID"].iloc[0]
-    st.error(
-        f"Conflicting rows share ClinVar ID {example}. "
-        "Check the CSV or rebuild the run before comparing records."
-    )
+try:
+    df, count = read_variants(csv)
+except ValueError as error:
+    st.error(f"{error} Check data/processed/tp53_variants.csv or rebuild the run.")
     st.stop()
+if count:
+    st.warning(f"Ignored {count:,} exact duplicate {'row' if count == 1 else 'rows'} in the CSV.")
 df["Position"] = df.Position.astype(int)
 qc = json.loads((ROOT / "results/qc.json").read_text())
 # Compare before applying user filters. A partial CSV can still be explored on its own.
